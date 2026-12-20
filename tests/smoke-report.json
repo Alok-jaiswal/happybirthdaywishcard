@@ -1,0 +1,427 @@
+{
+  "checks": [
+    {
+      "name": "envelope heading",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "envelope CTA text",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "date chip shows today",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "envelope page no h-overflow",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "music toggle present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "welcome message",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "welcome photo loaded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "confetti canvas mounted",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "welcome no h-overflow",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card 01 shown",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "counter is 01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "six dots",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "swipe hint on first card",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "prev disabled on first card",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card 01 image loaded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cards page no h-overflow",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "wheel scroll keeps card 01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card content scrolls vertically",
+      "ok": true,
+      "detail": "scrollTop=95"
+    },
+    {
+      "name": "swipe left -> card 02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card 02 heading",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "three polaroids",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card 02 images loaded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "swipe right -> back to 01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "next -> card 02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card 02 heading",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card 02 images loaded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card 02 no h-overflow",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "next -> card 03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card 03 heading",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card 03 images loaded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card 03 no h-overflow",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "next -> card 04",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card 04 heading",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card 04 images loaded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card 04 no h-overflow",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "next -> card 05",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card 05 heading",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card 05 images loaded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card 05 no h-overflow",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "candle wish granted",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cake gets wished state",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "next -> card 06",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card 06 heading",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card 06 images loaded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card 06 no h-overflow",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "next disabled on last card",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "dot jump back to 01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "dot jump to 06",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "finale title",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "finale replay button",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "finale whatsapp button",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "share intercepted",
+      "ok": true,
+      "detail": "https://wa.me/?text=Hey%20Neetu!%20%E2%9D%A4%EF%B8%8F%20I%20made%20a%20little%20birthday%20surprise%20for%20you.%20Open%20this%20and%20enjoy%20your%20special%20day!%20%F0%9F%8E%80%0A%0Ahttp%3A%2F%2Flocalhost%3A4173%2F"
+    },
+    {
+      "name": "whatsapp share URL correct",
+      "ok": true,
+      "detail": "Hey Neetu! \u2764\ufe0f I made a little birthday surprise for you. Open this and enjoy your special day! \ud83c\udf80\n\nhttp://localhost:4173/"
+    },
+    {
+      "name": "finale closes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "replay returns to envelope",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "music toggle flips state",
+      "ok": true,
+      "detail": "true -> false"
+    },
+    {
+      "name": "[320x640] envelope heading",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[320x640] welcome message",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[320x640] card 01 visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[320x640] no h-overflow",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[375x667] envelope heading",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[375x667] welcome message",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[375x667] card 01 visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[375x667] no h-overflow",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[430x932] envelope heading",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[430x932] welcome message",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[430x932] card 01 visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[430x932] no h-overflow",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[768x1024] envelope heading",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[768x1024] welcome message",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[768x1024] card 01 visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[768x1024] no h-overflow",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[1024x768] envelope heading",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[1024x768] welcome message",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[1024x768] card 01 visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[1024x768] no h-overflow",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[1440x900] envelope heading",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[1440x900] welcome message",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[1440x900] card 01 visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[1440x900] no h-overflow",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[1440] mouse drag -> card 02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[1440] next button -> 03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[1440] arrow key -> 02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[1440] body not vertically scrollable",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "failed_requests": []
+}
