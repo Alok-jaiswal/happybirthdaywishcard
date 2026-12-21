@@ -12,6 +12,7 @@ import PhotoLightbox, { type PhotoRequest } from './components/PhotoLightbox';
 import HiddenSurprise from './components/HiddenSurprise';
 import WhatsAppIcon from './components/WhatsAppIcon';
 import { totalCards } from './data/birthdayCards';
+import { images } from './config/images';
 import { shareOnWhatsApp } from './utils/share';
 import { phaseFade } from './utils/motion';
 
@@ -120,6 +121,16 @@ export default function App() {
     setDirection(-1);
     setPhase('envelope');
     setRunId((r) => r + 1);
+  }, []);
+
+  // Warm every photo while the sealed envelope is on screen (~1 MB total), so
+  // swiping into any card shows its picture instantly instead of waiting for a
+  // network fetch after navigation.
+  useEffect(() => {
+    Object.values(images).forEach((src) => {
+      const img = new Image();
+      img.src = src;
+    });
   }, []);
 
   // Desktop keyboard navigation (blocked while any overlay is open)

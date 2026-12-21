@@ -36,7 +36,7 @@
     {
       "name": "envelope@390x844: envelope inside viewport",
       "ok": true,
-      "detail": "envBottom=626.9859619140625"
+      "detail": "envBottom=626.9100952148438"
     },
     {
       "name": "envelope@390x844: no horizontal overflow",
@@ -346,7 +346,7 @@
     {
       "name": "music never restarted across replay",
       "ok": true,
-      "detail": "paused=False t 15.3 -> 17.4"
+      "detail": "paused=False t 13.6 -> 15.7"
     },
     {
       "name": "WhatsApp share opens wa.me",
@@ -371,7 +371,7 @@
     {
       "name": "envelope@320x568: envelope inside viewport",
       "ok": true,
-      "detail": "envBottom=438.0519714355469"
+      "detail": "envBottom=438.0519104003906"
     },
     {
       "name": "envelope@320x568: no horizontal overflow",
@@ -386,7 +386,7 @@
     {
       "name": "envelope@375x667: envelope inside viewport",
       "ok": true,
-      "detail": "envBottom=509.0968017578125"
+      "detail": "envBottom=509.0260009765625"
     },
     {
       "name": "envelope@375x667: no horizontal overflow",
@@ -401,7 +401,7 @@
     {
       "name": "envelope@390x844: envelope inside viewport",
       "ok": true,
-      "detail": "envBottom=623.3338623046875"
+      "detail": "envBottom=623.123291015625"
     },
     {
       "name": "envelope@390x844: no horizontal overflow",
@@ -426,7 +426,7 @@
     {
       "name": "envelope@430x932: envelope inside viewport",
       "ok": true,
-      "detail": "envBottom=672.9884643554688"
+      "detail": "envBottom=672.9354248046875"
     },
     {
       "name": "envelope@430x932: no horizontal overflow",
@@ -2276,7 +2276,7 @@
     {
       "name": "reduced-motion: opens promptly (< 2s)",
       "ok": true,
-      "detail": "1.56s"
+      "detail": "1.50s"
     },
     {
       "name": "zero console/page/request errors",
