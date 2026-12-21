@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
-import { X, ZoomIn } from 'lucide-react';
+import { X } from 'lucide-react';
 import { EASE } from '../utils/motion';
 
 export interface PhotoRequest {
@@ -63,9 +63,6 @@ export default function PhotoLightbox({ photo, onClose }: Props) {
             >
               <X size={20} aria-hidden="true" />
             </button>
-            <span className="lightbox__badge" aria-hidden="true">
-              <ZoomIn size={14} />
-            </span>
           </motion.div>
         </motion.div>
       )}

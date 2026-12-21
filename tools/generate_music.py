@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Generate 'soft-piano.mp3' — an original, royalty-free instrumental piano loop.
+"""Generate 'soft-piano-fallback.mp3' — an original, royalty-free instrumental piano loop.
 
 The track is synthesized from scratch (additive synthesis + Schroeder reverb),
 so the output is 100% original and free to use. Deterministic (fixed seed).
 
 Usage : python3 tools/generate_music.py
-Output: src/assets/music/soft-piano.mp3
+Output: src/assets/music/soft-piano-fallback.mp3
 """
 import math
 import os
@@ -26,7 +26,7 @@ LOOP = int(round(BAR * N_BARS * SR))
 TAIL = int(round(4.0 * SR))
 TOTAL = LOOP + TAIL
 OUT_MP3 = os.path.join(
-    os.path.dirname(os.path.abspath(__file__)), "..", "src", "assets", "music", "soft-piano.mp3"
+    os.path.dirname(os.path.abspath(__file__)), "..", "src", "assets", "music", "soft-piano-fallback.mp3"
 )
 
 rng = np.random.default_rng(20261220)  # fixed seed -> reproducible

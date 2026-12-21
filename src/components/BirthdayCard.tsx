@@ -1,6 +1,6 @@
 import { useState, type CSSProperties, type MouseEvent } from 'react';
 import { motion } from 'framer-motion';
-import { Star, ZoomIn } from 'lucide-react';
+import { Star } from 'lucide-react';
 import { images } from '../config/images';
 import type { BirthdayCardData } from '../data/birthdayCards';
 import { rise } from '../utils/motion';
@@ -191,9 +191,6 @@ export default function BirthdayCard({ card, onCelebrate, onOpenPhoto, onOpenSur
               aria-label={`View photograph: ${card.imageAlt}`}
             >
               <img src={images[card.image]} alt={card.imageAlt} loading="lazy" decoding="async" draggable={false} />
-              <span className="photo-tap__hint" aria-hidden="true">
-                <ZoomIn size={13} />
-              </span>
             </motion.button>
             {floatingPetals}
           </div>
@@ -246,9 +243,6 @@ export default function BirthdayCard({ card, onCelebrate, onOpenPhoto, onOpenSur
               aria-label={`View photograph: ${card.imageAlt}`}
             >
               <img src={images[card.image]} alt={card.imageAlt} loading="lazy" decoding="async" draggable={false} />
-              <span className="photo-tap__hint" aria-hidden="true">
-                <ZoomIn size={13} />
-              </span>
             </motion.button>
           </div>
         );
@@ -267,9 +261,6 @@ export default function BirthdayCard({ card, onCelebrate, onOpenPhoto, onOpenSur
             >
               <img src={images[card.image]} alt={card.imageAlt} loading="lazy" decoding="async" draggable={false} />
               {corners}
-              <span className="photo-tap__hint" aria-hidden="true">
-                <ZoomIn size={13} />
-              </span>
             </motion.button>
             {stars}
           </div>
@@ -288,9 +279,6 @@ export default function BirthdayCard({ card, onCelebrate, onOpenPhoto, onOpenSur
               aria-label={`View photograph: ${card.imageAlt}`}
             >
               <img src={images[card.image]} alt={card.imageAlt} loading="lazy" decoding="async" draggable={false} />
-              <span className="photo-tap__hint" aria-hidden="true">
-                <ZoomIn size={13} />
-              </span>
             </motion.button>
 
             <motion.div className="cake-col" variants={rise(0.4)} initial="hidden" animate="show">
@@ -347,9 +335,6 @@ export default function BirthdayCard({ card, onCelebrate, onOpenPhoto, onOpenSur
             >
               <img src={images[card.image]} alt={card.imageAlt} loading="lazy" decoding="async" draggable={false} />
               {corners}
-              <span className="photo-tap__hint" aria-hidden="true">
-                <ZoomIn size={13} />
-              </span>
             </motion.button>
             {floatingPetals}
           </div>

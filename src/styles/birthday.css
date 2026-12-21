@@ -888,40 +888,6 @@
   outline-offset: 3px;
 }
 
-.photo-tap__hint {
-  position: absolute;
-  top: 12px;
-  right: 12px;
-  width: 26px;
-  height: 26px;
-  border-radius: 50%;
-  display: grid;
-  place-items: center;
-  background: rgba(255, 253, 250, 0.88);
-  border: 1px solid rgba(214, 180, 119, 0.6);
-  color: var(--plum);
-  opacity: 0;
-  transform: scale(0.85);
-  transition:
-    opacity 0.25s ease,
-    transform 0.25s ease;
-  pointer-events: none;
-  z-index: 3;
-}
-
-.photo-tap:hover .photo-tap__hint,
-.photo-tap:focus-visible .photo-tap__hint {
-  opacity: 1;
-  transform: scale(1);
-}
-
-@media (hover: none) {
-  .photo-tap__hint {
-    opacity: 0.92;
-    transform: scale(1);
-  }
-}
-
 @media (hover: hover) and (pointer: fine) {
   .photo-frame,
   .floral-frame {
@@ -1724,21 +1690,6 @@
   outline-offset: 3px;
 }
 
-.lightbox__badge {
-  position: absolute;
-  left: 14px;
-  bottom: 14px;
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
-  padding: 5px 11px;
-  border-radius: 999px;
-  background: rgba(30, 18, 26, 0.6);
-  color: #fff7f5;
-  font-size: 0.62rem;
-  letter-spacing: 0.08em;
-  pointer-events: none;
-}
 
 @media (max-width: 480px) {
   .lightbox__close {

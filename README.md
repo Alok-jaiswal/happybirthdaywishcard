@@ -87,7 +87,7 @@ sends the real HTTPS address, with the message:
 | **Photographs** | `src/assets/neetu/` + `src/config/images.ts` |
 | **Colours & fonts** | `src/styles/global.css` (`:root` variables) |
 | **Card layouts & styling** | `src/styles/birthday.css` |
-| **Background music** | `src/assets/music/soft-piano.mp3` (regenerate: `npm run generate:music`) |
+| **Background music** | `src/assets/music/happy-birthday-piano.mp3` (see *Background music* below; fallback generator: `npm run generate:music`) |
 | **Opening screen copy / 24 December badge** | `src/components/BirthdayEnvelope.tsx` |
 | **Hidden star message** | `src/components/HiddenSurprise.tsx` |
 | **Finale copy** | `src/components/FinaleOverlay.tsx` |
@@ -125,7 +125,7 @@ src/
     images.ts               # ← central photo registry
   assets/
     neetu/                  # her photographs (optimised WebP)
-    music/soft-piano.mp3    # original royalty-free instrumental loop
+    music/happy-birthday-piano.mp3  # "Happy Birthday To You" — pianocafe_Kumi (Pixabay)
   styles/
     global.css              # palette, typography, buttons, ambience
     birthday.css            # envelope, cards, cake, overlays
@@ -143,9 +143,16 @@ tools/
 
 ## Background music
 
-The loop is **100 % original and royalty-free** — it is synthesised from scratch by
-`tools/generate_music.py` (additive piano-style synthesis + Schroeder reverb, fixed
-seed, seamless 58-second loop), so there is no licensing concern at all.
+The track is **"Happy Birthday To You" by pianocafe_Kumi** — a gentle solo-piano
+birthday piece downloaded from [Pixabay](https://pixabay.com/music/modern-classical-happy-birthday-to-you-370804/),
+free to use under the [Pixabay Content License](https://pixabay.com/service/license-summary/)
+(commercial use allowed, no attribution required). It lives at
+`src/assets/music/happy-birthday-piano.mp3` (256 kbps, ~800 KB).
+
+`tools/generate_music.py` (and `npm run generate:music`) remains available as an
+optional fallback: it synthesises a completely original royalty-free piano loop
+(`soft-piano-fallback.mp3`) from scratch with numpy + LAME, in case the bundled
+track ever needs replacing.
 
 Behaviour:
 

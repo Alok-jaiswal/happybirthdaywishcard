@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { Volume1, Volume2, VolumeX } from 'lucide-react';
-import musicUrl from '../assets/music/soft-piano.mp3';
+import musicUrl from '../assets/music/happy-birthday-piano.mp3';
 
 const PREF_KEY = 'neetu-birthday-music';
 const VOLUME_KEY = 'neetu-birthday-volume';
