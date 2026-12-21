@@ -3,28 +3,29 @@ import { AnimatePresence, motion } from 'framer-motion';
 import BirthdayCard from './BirthdayCard';
 import { birthdayCards } from '../data/birthdayCards';
 import { stageVariants } from '../utils/motion';
+import type { PhotoRequest } from './PhotoLightbox';
 
 interface Props {
   index: number;
   direction: number;
   onSwipe: (delta: number) => void;
   onCelebrate: (mode: 'gentle' | 'grand') => void;
-  onOpenFinale: () => void;
-  onReplay: () => void;
+  onOpenPhoto: (photo: PhotoRequest) => void;
+  onOpenSurprise: () => void;
 }
 
 /**
- * One card at a time with touch swipe, mouse drag, slide + fade transitions.
- * Vertical page scrolling is never hijacked (react-swipeable only fires on
- * clearly horizontal gestures, and the page itself does not scroll here).
+ * One card at a time with touch swipe, mouse drag and slide + fade
+ * transitions. Vertical page scrolling is never hijacked (react-swipeable
+ * only fires on clearly horizontal gestures, and cards never scroll).
  */
 export default function CardNavigation({
   index,
   direction,
   onSwipe,
   onCelebrate,
-  onOpenFinale,
-  onReplay,
+  onOpenPhoto,
+  onOpenSurprise,
 }: Props) {
   const card = birthdayCards[index];
 
@@ -53,8 +54,8 @@ export default function CardNavigation({
           <BirthdayCard
             card={card}
             onCelebrate={onCelebrate}
-            onOpenFinale={onOpenFinale}
-            onReplay={onReplay}
+            onOpenPhoto={onOpenPhoto}
+            onOpenSurprise={onOpenSurprise}
           />
         </motion.div>
       </AnimatePresence>

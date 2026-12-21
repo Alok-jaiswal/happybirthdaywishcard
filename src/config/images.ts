@@ -1,12 +1,12 @@
-import neetuMain from '../assets/neetu/neetu-main.jpg';
-import neetuTraditional from '../assets/neetu/neetu-traditional.jpg';
-import neetuCasual from '../assets/neetu/neetu-casual.jpg';
-import neetuCool from '../assets/neetu/neetu-cool.jpg';
-import neetuEvening from '../assets/neetu/neetu-evening.jpg';
-import neetuPortrait from '../assets/neetu/neetu-portrait.jpg';
-import neetuDreamy from '../assets/neetu/neetu-dreamy.jpg';
-import neetuCake from '../assets/neetu/neetu-cake.jpg';
-import neetuSmile from '../assets/neetu/neetu-smile.jpg';
+import neetuMain from '../assets/neetu/neetu-main.webp';
+import neetuTraditional from '../assets/neetu/neetu-traditional.webp';
+import neetuCasual from '../assets/neetu/neetu-casual.webp';
+import neetuCool from '../assets/neetu/neetu-cool.webp';
+import neetuEvening from '../assets/neetu/neetu-evening.webp';
+import neetuPortrait from '../assets/neetu/neetu-portrait.webp';
+import neetuDreamy from '../assets/neetu/neetu-dreamy.webp';
+import neetuCake from '../assets/neetu/neetu-cake.webp';
+import neetuSmile from '../assets/neetu/neetu-smile.webp';
 
 /**
  * Central photo configuration.

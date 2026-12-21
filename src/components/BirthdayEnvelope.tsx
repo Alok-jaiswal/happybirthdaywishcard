@@ -4,7 +4,7 @@ import { Heart } from 'lucide-react';
 interface Props {
   /** Fired on the first click — used to arm the background music. */
   onOpen: () => void;
-  /** Fired once the envelope opening animation finishes. */
+  /** Fired once the (deliberately leisurely) opening animation finishes. */
   onOpened: () => void;
 }
 
@@ -13,8 +13,9 @@ function prefersReducedMotion(): boolean {
 }
 
 /**
- * Full-screen opening experience: greeting, glowing sealed envelope,
- * and the CTA that starts the surprise.
+ * The opening experience: greeting, animated birthday-date badge,
+ * glowing sealed envelope and the CTA that starts the surprise.
+ * The opening sequence is intentionally slow enough to enjoy (~3s).
  */
 export default function BirthdayEnvelope({ onOpen, onOpened }: Props) {
   const [opening, setOpening] = useState(false);
@@ -32,14 +33,9 @@ export default function BirthdayEnvelope({ onOpen, onOpened }: Props) {
     setOpening(true);
     onOpen();
     const reduced = prefersReducedMotion();
-    timersRef.current.push(window.setTimeout(onOpened, reduced ? 350 : 1780));
+    // Longer viewing time: watch the flap lift, the seal break, the letter rise.
+    timersRef.current.push(window.setTimeout(onOpened, reduced ? 500 : 3000));
   };
-
-  const dateLong = new Date().toLocaleDateString('en-GB', {
-    day: 'numeric',
-    month: 'long',
-    year: 'numeric',
-  });
 
   return (
     <section className="envelope-screen">
@@ -52,6 +48,18 @@ export default function BirthdayEnvelope({ onOpen, onOpened }: Props) {
           Someone special deserves something a little more special today.
         </p>
 
+        {/* elegant birthday date — animated celebration badge */}
+        <div className="birthday-date" aria-label="Birthday date: 24 December">
+          <span className="birthday-date__sparkle birthday-date__sparkle--a" aria-hidden="true">
+            ✦
+          </span>
+          <span className="birthday-date__value">24 December</span>
+          <span className="birthday-date__sparkle birthday-date__sparkle--b" aria-hidden="true">
+            ✦
+          </span>
+        </div>
+        <p className="birthday-date__label">Made Special for 24 December</p>
+
         <div className={`env${opening ? ' env--opening' : ''}`} aria-hidden="true">
           <span className="env__glow" />
           <span className="env__back" />
@@ -62,6 +70,7 @@ export default function BirthdayEnvelope({ onOpen, onOpened }: Props) {
               <br />
               <em>Neetu!</em>
             </span>
+            <span className="env__letter-date">24 · 12</span>
           </span>
           <span className="env__front" />
           <span className="env__flap" />
@@ -77,11 +86,6 @@ export default function BirthdayEnvelope({ onOpen, onOpened }: Props) {
           <Heart size={16} strokeWidth={2.2} aria-hidden="true" />
           Open Your Birthday Surprise ❤️
         </button>
-
-        <p className="date-chip">
-          <span className="date-chip__dot" aria-hidden="true" />
-          Today · {dateLong}
-        </p>
       </div>
     </section>
   );

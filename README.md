@@ -5,9 +5,11 @@ cards wrapped in an elegant opening experience, built with **React + TypeScript 
 Vite + Framer Motion**. Designed mobile-first (it's meant to be opened from WhatsApp),
 and it works beautifully on desktop too.
 
-> **The experience:** a sealed envelope → welcome screen with confetti → six distinct
-> swipeable cards (photos, Hinglish messages, floating petals, an interactive
-> birthday cake you can blow candles out of) → a grand finale with replay and
+> **The experience:** a sealed envelope badged **24 December** → a leisurely opening
+> animation (flap, seal, rising letter) → six **full-screen** swipeable cards that
+> each fit one mobile viewport with no scrolling (photos, Hinglish messages,
+> floating petals) → tap any photo to zoom it → individually tappable cake candles →
+> a hidden golden star surprise → a grand finale with her photo, replay and
 > WhatsApp sharing.
 
 ---
@@ -86,7 +88,8 @@ sends the real HTTPS address, with the message:
 | **Colours & fonts** | `src/styles/global.css` (`:root` variables) |
 | **Card layouts & styling** | `src/styles/birthday.css` |
 | **Background music** | `src/assets/music/soft-piano.mp3` (regenerate: `npm run generate:music`) |
-| **Opening screen copy** | `src/components/BirthdayEnvelope.tsx`, `src/components/WelcomeScreen.tsx` |
+| **Opening screen copy / 24 December badge** | `src/components/BirthdayEnvelope.tsx` |
+| **Hidden star message** | `src/components/HiddenSurprise.tsx` |
 | **Finale copy** | `src/components/FinaleOverlay.tsx` |
 
 ### Replacing a photo
@@ -105,26 +108,27 @@ no cropping of the faces).
 ```
 src/
   components/
-    BirthdayEnvelope.tsx     # sealed-envelope opening screen
-    WelcomeScreen.tsx        # main photo + welcome message + confetti
+    BirthdayEnvelope.tsx     # sealed-envelope opening + 24 December badge
     CardNavigation.tsx       # swipe / drag / slide-fade card stage
-    BirthdayCard.tsx         # the six distinct card layouts
+    BirthdayCard.tsx         # the six single-screen card layouts
+    PhotoLightbox.tsx        # tap-to-zoom photo overlay
+    HiddenSurprise.tsx       # hidden golden star message
     ProgressIndicator.tsx    # 01/06 counter + six dots
-    BackgroundMusic.tsx      # soft piano loop + toggle
+    BackgroundMusic.tsx      # soft piano loop + toggle + volume slider
     ConfettiCelebration.tsx  # canvas confetti (gentle + grand)
     FloatingDecorations.tsx  # petals, sparkles, drifting orbs
-    FinaleOverlay.tsx        # completion celebration + share
+    FinaleOverlay.tsx        # finale photo + replay + share
     WhatsAppIcon.tsx
   data/
     birthdayCards.ts         # ← all messages & card config
   config/
     images.ts               # ← central photo registry
   assets/
-    neetu/                  # her photographs (web-optimised JPEG)
+    neetu/                  # her photographs (optimised WebP)
     music/soft-piano.mp3    # original royalty-free instrumental loop
   styles/
     global.css              # palette, typography, buttons, ambience
-    birthday.css            # envelope, cards, cake, finale
+    birthday.css            # envelope, cards, cake, overlays
   utils/
     share.ts                # dynamic WhatsApp share URL
     motion.ts               # shared Framer Motion variants
@@ -145,10 +149,13 @@ seed, seamless 58-second loop), so there is no licensing concern at all.
 
 Behaviour:
 
-- Never autoplays — starts only after the first interaction (opening the envelope).
-- Smooth volume fade in/out; floating toggle button.
-- Preference persisted in `localStorage` (`neetu-birthday-music`) and kept alive
-  across card navigation.
+- Never autoplays — starts only after **Open Your Birthday Surprise** is clicked.
+- Default volume **25 %**, with a smooth volume slider on the floating toggle and
+  a subtle equaliser visualiser while playing.
+- One persistent audio element — the same track keeps playing across all six cards
+  and the finale, never restarting; preference + volume persisted in `localStorage`.
+- If the MP3 ever fails to load, the control flips to a graceful "unavailable"
+  state instead of breaking.
 
 ---
 
@@ -159,28 +166,36 @@ npm run build && npm run preview   # terminal 1
 python3 tools/smoke_test.py        # terminal 2 (needs: pip install playwright)
 ```
 
-The suite walks the entire journey (envelope → welcome → all six cards → candles →
-finale → share → replay), exercises touch swipe, mouse drag, keyboard arrows,
-progress dots and buttons, and verifies every viewport for horizontal overflow.
+The suite walks the entire journey (envelope with the 24 December badge → longer
+opening animation → all six full-screen cards → photo lightbox → swipe/arrows/dots/
+keys → individually tappable candles → hidden star surprise → auto finale → share →
+Experience Again replay), asserts **every card fits one viewport without internal
+scrolling** at 320 × 568, 375 × 667, 390 × 844, 430 × 932, 768 × 1024, 1024 × 768
+and 1440 × 900, checks music volume/slider/fallback, and finishes with a
+reduced-motion pass.
 
 ### Quality checklist — verified
 
 | # | Check | Status |
 | --- | --- | --- |
-| 1 | All six cards display correctly | ✅ (visual review + assertions) |
-| 2 | All personal photographs load | ✅ (`naturalWidth > 0` on every card) |
-| 3 | Swipe works on mobile | ✅ (real touch events, 390 × 844) |
-| 4 | Mouse navigation works on desktop | ✅ (drag + arrows at 1440 × 900) |
-| 5 | Buttons work correctly | ✅ (next/prev/dots/blow/replay/share/close) |
-| 6 | Animations are smooth | ✅ (Framer Motion, reduced-motion respected) |
-| 7 | Music toggle works | ✅ (auto-start after first interaction + toggle) |
-| 8 | No horizontal scrolling | ✅ at 320 / 375 / 390 / 430 / 768 / 1024 / 1440 |
-| 9 | No console errors | ✅ (0 console errors, 0 page errors, 0 failed requests) |
-| 10 | Production build succeeds | ✅ (`npm run build`) |
-| 11 | Website loads over HTTPS after deployment | ✅ (relative paths; deploy per instructions above) |
-| 12 | WhatsApp sharing generates the correct URL | ✅ (dynamic `wa.me` link with live URL) |
+| 1 | Date shows **24** December everywhere (badge, label, topbar, every card) | ✅ |
+| 2 | All six messages unchanged (frozen copy) | ✅ (verbatim assertions on the hidden message + wish) |
+| 3 | Every card fits ONE screen — no internal scrolling | ✅ (scrollHeight assertions on all 6 cards × 7 viewports) |
+| 4 | No horizontal overflow | ✅ at 320 / 375 / 390 / 430 / 768 / 1024 / 1440 |
+| 5 | Photos visible, loaded, correctly positioned | ✅ (`naturalWidth > 0` + in-card rect checks) |
+| 6 | Text readable on small screens (clamped fonts) | ✅ (visual review + label/heading/footnote rects) |
+| 7 | Envelope CTA → longer opening animation → card 1 | ✅ (≥ 2.5 s viewing time asserted) |
+| 8 | Tap photo → zoom overlay with visible close, no nav while open | ✅ (X, backdrop, Escape all tested) |
+| 9 | Swipe + arrows + dots + keyboard navigation | ✅ (touch, mouse drag, keys, dots) |
+| 10 | Candles blow out individually → confetti + wish reveal | ✅ |
+| 11 | Hidden golden star → exact surprise message | ✅ (verbatim) |
+| 12 | Music: 25 % default, slider, pause/resume, never restarts, no errors | ✅ |
+| 13 | Final confetti + finale photo + Experience Again replay | ✅ (auto-arrives after card 6; swipe-past also opens it) |
+| 14 | WhatsApp share builds the live URL dynamically | ✅ (decoded `wa.me` text checked) |
+| 15 | No console/page/request errors | ✅ (0 / 0 / 0) |
+| 16 | Production build succeeds, reduced-motion respected | ✅ |
 
-**Final test run: 84/84 checks passed.**
+**Final test run: 456/456 checks passed.**
 
 ---
 

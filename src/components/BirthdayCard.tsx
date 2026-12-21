@@ -1,16 +1,19 @@
-import { useState, type CSSProperties } from 'react';
+import { useState, type CSSProperties, type MouseEvent } from 'react';
 import { motion } from 'framer-motion';
-import { Wind } from 'lucide-react';
+import { Star, ZoomIn } from 'lucide-react';
 import { images } from '../config/images';
 import type { BirthdayCardData } from '../data/birthdayCards';
 import { rise } from '../utils/motion';
+import type { PhotoRequest } from './PhotoLightbox';
 
 interface Props {
   card: BirthdayCardData;
   onCelebrate: (mode: 'gentle' | 'grand') => void;
-  onOpenFinale: () => void;
-  onReplay: () => void;
+  onOpenPhoto: (photo: PhotoRequest) => void;
+  onOpenSurprise: () => void;
 }
+
+const BIRTHDAY_DATE = '24 December';
 
 /** Delicate gold corner flourish used by the framed layouts. */
 function Flourish({ className }: { className: string }) {
@@ -37,11 +40,11 @@ function Flourish({ className }: { className: string }) {
 const PETAL_SPOTS = [6, 22, 44, 63, 82, 93];
 
 /**
- * One birthday card. Every layout is visually distinct — photo placement,
- * colour treatment and motion all vary while staying inside the palette.
+ * One birthday card — every layout fits a single mobile viewport
+ * (no internal scrolling): label → heading → photo → complete message.
  */
-export default function BirthdayCard({ card, onCelebrate, onOpenFinale, onReplay }: Props) {
-  const [wished, setWished] = useState(false);
+export default function BirthdayCard({ card, onCelebrate, onOpenPhoto, onOpenSurprise }: Props) {
+  const [blown, setBlown] = useState<boolean[]>([false, false, false]);
 
   const themeStyle = {
     '--card-bg': card.theme.bg,
@@ -49,8 +52,23 @@ export default function BirthdayCard({ card, onCelebrate, onOpenFinale, onReplay
     '--ink': card.theme.ink,
   } as CSSProperties;
 
+  const openPhoto = (src: string, alt: string) => (e: MouseEvent) => {
+    e.stopPropagation();
+    onOpenPhoto({ src, alt });
+  };
+
+  const label = (
+    <motion.div className="card__label" variants={rise(0)} initial="hidden" animate="show">
+      <span className="card__label-num">Card {card.number}</span>
+      <span className="card__label-dot" aria-hidden="true">
+        ·
+      </span>
+      <span className="card__label-date">{BIRTHDAY_DATE}</span>
+    </motion.div>
+  );
+
   const heading = (
-    <motion.h2 className="card__heading" variants={rise(0.06)} initial="hidden" animate="show">
+    <motion.h2 className="card__heading" variants={rise(0.05)} initial="hidden" animate="show">
       {card.heading}
     </motion.h2>
   );
@@ -58,14 +76,12 @@ export default function BirthdayCard({ card, onCelebrate, onOpenFinale, onReplay
   const headingGold = (
     <motion.h2
       className="card__heading card__heading--gold"
-      variants={rise(0.06)}
+      variants={rise(0.05)}
       initial="hidden"
       animate="show"
     >
       {(() => {
-        const split = card.heading.match(
-          /^(.*?)\s*(\p{Extended_Pictographic}(?:\uFE0F)?)\s*$/u,
-        );
+        const split = card.heading.match(/^(.*?)\s*(\p{Extended_Pictographic}(?:\uFE0F)?)\s*$/u);
         return split ? (
           <>
             {split[1]}
@@ -78,28 +94,26 @@ export default function BirthdayCard({ card, onCelebrate, onOpenFinale, onReplay
     </motion.h2>
   );
 
-  const paragraphs = (base = 0.3) => (
+  const body = (base = 0.28) => (
     <>
       {card.paragraphs.map((p, i) => (
         <motion.p
           key={`p-${i}`}
           className="card__p"
-          variants={rise(base + i * 0.14)}
+          variants={rise(base + i * 0.1)}
           initial="hidden"
           animate="show"
         >
           {p}
         </motion.p>
       ))}
+      {card.footnote && (
+        <motion.p className="card__footnote" variants={rise(base + 0.45)} initial="hidden" animate="show">
+          {card.footnote}
+        </motion.p>
+      )}
     </>
   );
-
-  const footnote = (delay = 0.95) =>
-    card.footnote ? (
-      <motion.p className="card__footnote" variants={rise(delay)} initial="hidden" animate="show">
-        {card.footnote}
-      </motion.p>
-    ) : null;
 
   const floatingPetals = (
     <span className="card__petals" aria-hidden="true">
@@ -121,11 +135,11 @@ export default function BirthdayCard({ card, onCelebrate, onOpenFinale, onReplay
     <span className="card__stars" aria-hidden="true">
       {[
         { left: '4%', top: '8%', delay: '0s', size: 15 },
-        { left: '88%', top: '4%', delay: '1.1s', size: 12 },
-        { left: '94%', top: '46%', delay: '2s', size: 16 },
-        { left: '2%', top: '58%', delay: '0.6s', size: 11 },
-        { left: '10%', top: '90%', delay: '1.6s', size: 13 },
-        { left: '84%', top: '86%', delay: '2.6s', size: 14 },
+        { left: '86%', top: '4%', delay: '1.1s', size: 12 },
+        { left: '92%', top: '46%', delay: '2s', size: 16 },
+        { left: '2%', top: '56%', delay: '0.6s', size: 11 },
+        { left: '8%', top: '88%', delay: '1.6s', size: 13 },
+        { left: '82%', top: '84%', delay: '2.6s', size: 14 },
       ].map((s, i) => (
         <span
           key={i}
@@ -153,244 +167,223 @@ export default function BirthdayCard({ card, onCelebrate, onOpenFinale, onReplay
     </>
   );
 
-  const renderLayout = () => {
+  const allBlown = blown.every(Boolean);
+
+  const blowCandle = (i: number) => {
+    if (blown[i]) return;
+    const next = blown.map((v, j) => (j === i ? true : v));
+    setBlown(next);
+    if (next.every(Boolean)) onCelebrate('grand'); // all candles out -> confetti
+  };
+
+  const renderMedia = () => {
     switch (card.layout) {
       case 'hero':
         return (
-          <div className="layout layout--hero">
-            <div className="hero__media">
-              <motion.figure
-                className="photo-frame photo-frame--hero"
-                variants={rise(0.12)}
-                initial="hidden"
-                animate="show"
-              >
-                <img src={images[card.image]} alt={card.imageAlt} loading="lazy" decoding="async" />
-              </motion.figure>
-              {floatingPetals}
-            </div>
-            <div className="hero__copy">
-              <span className="card__eyebrow">card {card.number} · for you</span>
-              {headingGold}
-              {paragraphs(0.32)}
-              {footnote(0.95)}
-            </div>
+          <div className="card__media media-hero">
+            <motion.button
+              type="button"
+              className="photo-frame photo-tap"
+              variants={rise(0.1)}
+              initial="hidden"
+              animate="show"
+              onClick={openPhoto(images[card.image], card.imageAlt)}
+              aria-label={`View photograph: ${card.imageAlt}`}
+            >
+              <img src={images[card.image]} alt={card.imageAlt} loading="lazy" decoding="async" draggable={false} />
+              <span className="photo-tap__hint" aria-hidden="true">
+                <ZoomIn size={13} />
+              </span>
+            </motion.button>
+            {floatingPetals}
           </div>
         );
 
       case 'collage':
         return (
-          <div className="layout layout--collage">
-            <div className="collage__head">
-              <motion.span className="card__eyebrow" variants={rise(0.02)} initial="hidden" animate="show">
-                little moments
-              </motion.span>
-              {heading}
-            </div>
+          <div className="card__media media-collage">
             <div className="polaroids">
               {card.polaroids?.map((poly, i) => (
-                <motion.figure
+                <motion.button
                   key={poly.image}
+                  type="button"
                   className={`polaroid-wrap polaroid-wrap--${i + 1}`}
-                  variants={rise(0.24 + i * 0.16)}
+                  variants={rise(0.2 + i * 0.12)}
                   initial="hidden"
                   animate="show"
+                  onClick={openPhoto(images[poly.image], `Neetu — ${poly.caption}`)}
+                  aria-label={`View photograph: ${poly.caption}`}
                 >
-                  <div className="polaroid">
+                  <span className="polaroid">
                     <span className="polaroid__tape" aria-hidden="true" />
                     <span className="polaroid__photo">
                       <img
                         src={images[poly.image]}
-                        alt={`Neetu — ${poly.caption}`}
+                        alt=""
                         loading="lazy"
                         decoding="async"
+                        draggable={false}
                       />
                     </span>
-                    <figcaption>{poly.caption}</figcaption>
-                  </div>
-                </motion.figure>
+                    <span className="polaroid__caption">{poly.caption}</span>
+                  </span>
+                </motion.button>
               ))}
             </div>
-            {paragraphs(0.8)}
-            {footnote(1.25)}
           </div>
         );
 
       case 'portrait':
         return (
-          <div className="layout layout--portrait">
-            <motion.figure
-              className="photo-frame photo-frame--portrait"
+          <div className="card__media media-portrait">
+            <motion.button
+              type="button"
+              className="photo-frame photo-tap"
               variants={rise(0.1)}
               initial="hidden"
               animate="show"
+              onClick={openPhoto(images[card.image], card.imageAlt)}
+              aria-label={`View photograph: ${card.imageAlt}`}
             >
-              <img src={images[card.image]} alt={card.imageAlt} loading="lazy" decoding="async" />
-            </motion.figure>
-            <motion.div
-              className="portrait__panel"
-              variants={rise(0.34)}
-              initial="hidden"
-              animate="show"
-            >
-              <span className="card__eyebrow">a little appreciation</span>
-              {heading}
-              {paragraphs(0.46)}
-              {footnote(1.05)}
-            </motion.div>
+              <img src={images[card.image]} alt={card.imageAlt} loading="lazy" decoding="async" draggable={false} />
+              <span className="photo-tap__hint" aria-hidden="true">
+                <ZoomIn size={13} />
+              </span>
+            </motion.button>
           </div>
         );
 
       case 'framed':
         return (
-          <div className="layout layout--framed">
-            <div className="framed__media">
-              <motion.figure
-                className="floral-frame"
-                variants={rise(0.12)}
-                initial="hidden"
-                animate="show"
-              >
-                <img src={images[card.image]} alt={card.imageAlt} loading="lazy" decoding="async" />
-                {corners}
-              </motion.figure>
-              {stars}
-            </div>
-            <div className="framed__copy">
-              {heading}
-              {paragraphs(0.36)}
-              {footnote(1)}
-            </div>
+          <div className="card__media media-framed">
+            <motion.button
+              type="button"
+              className="floral-frame photo-tap"
+              variants={rise(0.1)}
+              initial="hidden"
+              animate="show"
+              onClick={openPhoto(images[card.image], card.imageAlt)}
+              aria-label={`View photograph: ${card.imageAlt}`}
+            >
+              <img src={images[card.image]} alt={card.imageAlt} loading="lazy" decoding="async" draggable={false} />
+              {corners}
+              <span className="photo-tap__hint" aria-hidden="true">
+                <ZoomIn size={13} />
+              </span>
+            </motion.button>
+            {stars}
           </div>
         );
 
       case 'cake':
         return (
-          <div className="layout layout--cake">
-            <div className="cake__head">
-              <motion.span
-                className="card__eyebrow"
-                variants={rise(0.02)}
-                initial="hidden"
-                animate="show"
-              >
-                make a wish
-              </motion.span>
-              {heading}
-            </div>
+          <div className="card__media media-cake">
+            <motion.button
+              type="button"
+              className="photo-frame photo-tap cake-photo"
+              variants={rise(0.1)}
+              initial="hidden"
+              animate="show"
+              onClick={openPhoto(images[card.image], card.imageAlt)}
+              aria-label={`View photograph: ${card.imageAlt}`}
+            >
+              <img src={images[card.image]} alt={card.imageAlt} loading="lazy" decoding="async" draggable={false} />
+              <span className="photo-tap__hint" aria-hidden="true">
+                <ZoomIn size={13} />
+              </span>
+            </motion.button>
 
-            <div className="cake__media">
-              <motion.figure
-                className="photo-frame photo-frame--cake"
-                variants={rise(0.16)}
-                initial="hidden"
-                animate="show"
-              >
-                <img src={images[card.image]} alt={card.imageAlt} loading="lazy" decoding="async" />
-              </motion.figure>
-
-              <motion.div
-                className={`cake${wished ? ' cake--wished' : ''}`}
-                variants={rise(0.55)}
-                initial="hidden"
-                animate="show"
-                aria-hidden="true"
-              >
+            <motion.div className="cake-col" variants={rise(0.4)} initial="hidden" animate="show">
+              <div className={`cake${allBlown ? ' cake--wished' : ''}`} aria-hidden="true">
                 <span className="cake__candles">
                   {[0, 1, 2].map((i) => (
-                    <span key={i} className={`cake__candle cake__candle--${i + 1}`}>
+                    <button
+                      key={i}
+                      type="button"
+                      className={`cake__candle cake__candle--${i + 1}${blown[i] ? ' is-out' : ''}`}
+                      onClick={() => blowCandle(i)}
+                      aria-label={blown[i] ? `Candle ${i + 1} blown out` : `Blow out candle ${i + 1}`}
+                      tabIndex={-1}
+                    >
                       <span className="cake__flame" />
                       <span className="cake__smoke" />
-                    </span>
+                    </button>
                   ))}
                 </span>
                 <span className="cake__tier cake__tier--top" />
                 <span className="cake__tier cake__tier--bottom" />
                 <span className="cake__plate" />
-              </motion.div>
+              </div>
+            </motion.div>
 
-              <motion.div
-                className="cake__actions"
-                variants={rise(0.95)}
-                initial="hidden"
-                animate="show"
-              >
-                <button
-                  type="button"
-                  className={`btn ${wished ? 'btn--ghost' : 'btn--primary'}`}
-                  onClick={() => {
-                    if (!wished) {
-                      setWished(true);
-                      onCelebrate('grand');
-                    }
-                  }}
-                  disabled={wished}
+            <div className="cake__status" aria-live="polite">
+              {allBlown ? (
+                <motion.p
+                  className="cake__wish"
+                  initial={{ opacity: 0, y: 8, scale: 0.96 }}
+                  animate={{ opacity: 1, y: 0, scale: 1 }}
+                  transition={{ duration: 0.55, delay: 0.25 }}
                 >
-                  {wished ? (
-                    'Wish granted ✨'
-                  ) : (
-                    <>
-                      Blow the candles
-                      <Wind size={17} aria-hidden="true" />
-                    </>
-                  )}
-                </button>
-              </motion.div>
-            </div>
-
-            <div className="cake__copy">
-              {paragraphs(0.7)}
-              {footnote(1.3)}
+                  May all your wishes come true, Neetu! ❤️
+                </motion.p>
+              ) : (
+                <p className="cake__hint">Tap the candles to blow them out 🌬️</p>
+              )}
             </div>
           </div>
         );
 
       case 'finale':
         return (
-          <div className="layout layout--finale">
-            <div className="finale-card__media">
-              <motion.figure
-                className="floral-frame floral-frame--tall"
-                variants={rise(0.12)}
-                initial="hidden"
-                animate="show"
-              >
-                <img src={images[card.image]} alt={card.imageAlt} loading="lazy" decoding="async" />
-                {corners}
-              </motion.figure>
-              {floatingPetals}
-            </div>
-            <div className="finale-card__copy">
-              <motion.span className="card__eyebrow" variants={rise(0.02)} initial="hidden" animate="show">
-                one last thing
-              </motion.span>
-              {heading}
-              {paragraphs(0.34)}
-              <motion.div
-                className="finale-card__actions"
-                variants={rise(1.2)}
-                initial="hidden"
-                animate="show"
-              >
-                <button type="button" className="btn btn--primary" onClick={onReplay}>
-                  Replay Your Surprise ❤️
-                </button>
-                <button type="button" className="btn btn--ghost" onClick={onOpenFinale}>
-                  Open your finale ✨
-                </button>
-              </motion.div>
-            </div>
+          <div className="card__media media-finale">
+            <motion.button
+              type="button"
+              className="floral-frame photo-tap"
+              variants={rise(0.1)}
+              initial="hidden"
+              animate="show"
+              onClick={openPhoto(images[card.image], card.imageAlt)}
+              aria-label={`View photograph: ${card.imageAlt}`}
+            >
+              <img src={images[card.image]} alt={card.imageAlt} loading="lazy" decoding="async" draggable={false} />
+              {corners}
+              <span className="photo-tap__hint" aria-hidden="true">
+                <ZoomIn size={13} />
+              </span>
+            </motion.button>
+            {floatingPetals}
           </div>
         );
     }
   };
+
+  const renderBody = () => (
+    <div className={`card__body${card.layout === 'portrait' ? ' card__body--panel' : ''}`}>
+      {card.layout === 'portrait' && (
+        <button
+          type="button"
+          className="hidden-star"
+          onClick={onOpenSurprise}
+          aria-label="A little hidden surprise — tap the star"
+        >
+          <Star size={17} fill="currentColor" strokeWidth={1.2} aria-hidden="true" />
+        </button>
+      )}
+      {body(card.layout === 'collage' ? 0.55 : 0.26)}
+    </div>
+  );
 
   return (
     <article className={`card card--${card.layout}`} style={themeStyle}>
       <span className="card__watermark" aria-hidden="true">
         {card.number}
       </span>
-      <div className="card__scroll">{renderLayout()}</div>
+      <div className="card__inner">
+        {label}
+        {card.layout === 'hero' ? headingGold : heading}
+        {renderMedia()}
+        {renderBody()}
+      </div>
     </article>
   );
 }

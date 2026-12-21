@@ -1,22 +1,25 @@
 {
-  "checks": [
+  "total": 456,
+  "passed": 456,
+  "failed": 0,
+  "results": [
     {
-      "name": "envelope heading",
+      "name": "title mentions Neetu",
+      "ok": true,
+      "detail": "A Birthday Surprise for Neetu \ud83c\udf80"
+    },
+    {
+      "name": "opening shows envelope",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "envelope CTA text",
+      "name": "no legacy welcome screen",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "date chip shows today",
-      "ok": true,
-      "detail": ""
-    },
-    {
-      "name": "envelope page no h-overflow",
+      "name": "CTA present",
       "ok": true,
       "detail": ""
     },
@@ -26,244 +29,304 @@
       "detail": ""
     },
     {
-      "name": "welcome message",
+      "name": "envelope@390x844: CTA inside viewport",
+      "ok": true,
+      "detail": "ctaBottom=717.59375 vh=844"
+    },
+    {
+      "name": "envelope@390x844: envelope inside viewport",
+      "ok": true,
+      "detail": "envBottom=627.0223388671875"
+    },
+    {
+      "name": "envelope@390x844: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "envelope: badge shows 24 December",
+      "ok": true,
+      "detail": "'24 December'"
+    },
+    {
+      "name": "envelope: label 'Made Special for 24 December'",
+      "ok": true,
+      "detail": "'Made Special for 24 December'"
+    },
+    {
+      "name": "opening animation gives viewing time (>= 2.5s)",
+      "ok": true,
+      "detail": "3.91s"
+    },
+    {
+      "name": "opening not stuck (<= 8s)",
+      "ok": true,
+      "detail": "3.91s"
+    },
+    {
+      "name": "card 01 label",
+      "ok": true,
+      "detail": "Card 01"
+    },
+    {
+      "name": "card 01 date everywhere",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "welcome photo loaded",
+      "name": "card01@390x844: card fits viewport height",
+      "ok": true,
+      "detail": "top=66 bottom=776.265625 vh=844"
+    },
+    {
+      "name": "card01@390x844: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "card01@390x844: no internal scrolling (inner/body/card)",
+      "ok": true,
+      "detail": "inner=0 body=0 card=0"
+    },
+    {
+      "name": "card01@390x844: message fully visible (no clipped paragraphs)",
+      "ok": true,
+      "detail": "paragraph bottoms vs card bottom 776.265625"
+    },
+    {
+      "name": "card01@390x844: media inside card",
+      "ok": true,
+      "detail": "media={'t': 154.203125, 'b': 462.5, 'l': 32.5, 'r': 357.5, 'w': 325, 'h': 308.296875}"
+    },
+    {
+      "name": "card01@390x844: label + heading visible",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "confetti canvas mounted",
+      "name": "card01@390x844: footnote visible & inside card",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "welcome no h-overflow",
+      "name": "card01@390x844: photos loaded",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "card 01 shown",
+      "name": "card01@390x844: label shows card number + 24 December",
+      "ok": true,
+      "detail": "'Card 01' / '24 December'"
+    },
+    {
+      "name": "hint chip is one line & fits",
+      "ok": true,
+      "detail": "{'h': 34.796875, 'w': 314.640625, 'stageW': 366}"
+    },
+    {
+      "name": "progress shows 01 / 06",
+      "ok": true,
+      "detail": "01/06"
+    },
+    {
+      "name": "music default volume ~25%",
+      "ok": true,
+      "detail": "volume=0.25"
+    },
+    {
+      "name": "music started after CTA",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "counter is 01",
+      "name": "music pauses",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "six dots",
+      "name": "volume slider opens",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "swipe hint on first card",
+      "name": "slider shows 25%",
+      "ok": true,
+      "detail": "value=25"
+    },
+    {
+      "name": "music resumes",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "prev disabled on first card",
+      "name": "volume back to ~25% after resume",
+      "ok": true,
+      "detail": "volume=0.25"
+    },
+    {
+      "name": "next arrow -> card 02",
+      "ok": true,
+      "detail": "Card 02"
+    },
+    {
+      "name": "prev arrow -> card 01",
+      "ok": true,
+      "detail": "Card 01"
+    },
+    {
+      "name": "dot -> card 03",
+      "ok": true,
+      "detail": "Card 03"
+    },
+    {
+      "name": "ArrowRight -> card 04",
+      "ok": true,
+      "detail": "Card 04"
+    },
+    {
+      "name": "ArrowLeft -> card 03",
+      "ok": true,
+      "detail": "Card 03"
+    },
+    {
+      "name": "mouse swipe (from heading) -> card 02",
+      "ok": true,
+      "detail": "Card 02"
+    },
+    {
+      "name": "mouse swipe did not open lightbox",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "card 01 image loaded",
+      "name": "touch swipe -> card 02",
+      "ok": true,
+      "detail": "Card 02"
+    },
+    {
+      "name": "tap photo opens lightbox",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "cards page no h-overflow",
+      "name": "lightbox photo loaded",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "wheel scroll keeps card 01",
+      "name": "lightbox blocks navigation (still card 01)",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "card content scrolls vertically",
-      "ok": true,
-      "detail": "scrollTop=95"
-    },
-    {
-      "name": "swipe left -> card 02",
+      "name": "Escape closes lightbox",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "card 02 heading",
+      "name": "backdrop click closes lightbox",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "three polaroids",
+      "name": "swipe from photo -> next card (no zoom)",
+      "ok": true,
+      "detail": "Card 02"
+    },
+    {
+      "name": "tap polaroid opens lightbox",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "card 02 images loaded",
+      "name": "close button closes lightbox",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "swipe right -> back to 01",
+      "name": "hidden star present on card 03",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "next -> card 02",
+      "name": "star opens surprise",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "card 02 heading",
+      "name": "hidden message verbatim",
+      "ok": true,
+      "detail": "Just a little reminder that you deserve every beautiful thing life has to offer."
+    },
+    {
+      "name": "surprise closes (X)",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "card 02 images loaded",
+      "name": "surprise closes (Escape)",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "card 02 no h-overflow",
+      "name": "card 05 label",
+      "ok": true,
+      "detail": "Card 05"
+    },
+    {
+      "name": "three candles",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "next -> card 03",
+      "name": "no candle blown yet",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "card 03 heading",
+      "name": "candle hint shown",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "card 03 images loaded",
+      "name": "all candles blown individually",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "card 03 no h-overflow",
+      "name": "wish revealed",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "next -> card 04",
+      "name": "cake wished state",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "card 04 heading",
+      "name": "card 06 label",
+      "ok": true,
+      "detail": "Card 06"
+    },
+    {
+      "name": "finale arrives automatically after card 06",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "card 04 images loaded",
+      "name": "finale photo loaded",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "card 04 no h-overflow",
+      "name": "Experience Again button",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "next -> card 05",
+      "name": "finale WhatsApp share",
       "ok": true,
       "detail": ""
-    },
-    {
-      "name": "card 05 heading",
-      "ok": true,
-      "detail": ""
-    },
-    {
-      "name": "card 05 images loaded",
-      "ok": true,
-      "detail": ""
-    },
-    {
-      "name": "card 05 no h-overflow",
-      "ok": true,
-      "detail": ""
-    },
-    {
-      "name": "candle wish granted",
-      "ok": true,
-      "detail": ""
-    },
-    {
-      "name": "cake gets wished state",
-      "ok": true,
-      "detail": ""
-    },
-    {
-      "name": "next -> card 06",
-      "ok": true,
-      "detail": ""
-    },
-    {
-      "name": "card 06 heading",
-      "ok": true,
-      "detail": ""
-    },
-    {
-      "name": "card 06 images loaded",
-      "ok": true,
-      "detail": ""
-    },
-    {
-      "name": "card 06 no h-overflow",
-      "ok": true,
-      "detail": ""
-    },
-    {
-      "name": "next disabled on last card",
-      "ok": true,
-      "detail": ""
-    },
-    {
-      "name": "dot jump back to 01",
-      "ok": true,
-      "detail": ""
-    },
-    {
-      "name": "dot jump to 06",
-      "ok": true,
-      "detail": ""
-    },
-    {
-      "name": "finale title",
-      "ok": true,
-      "detail": ""
-    },
-    {
-      "name": "finale replay button",
-      "ok": true,
-      "detail": ""
-    },
-    {
-      "name": "finale whatsapp button",
-      "ok": true,
-      "detail": ""
-    },
-    {
-      "name": "share intercepted",
-      "ok": true,
-      "detail": "https://wa.me/?text=Hey%20Neetu!%20%E2%9D%A4%EF%B8%8F%20I%20made%20a%20little%20birthday%20surprise%20for%20you.%20Open%20this%20and%20enjoy%20your%20special%20day!%20%F0%9F%8E%80%0A%0Ahttp%3A%2F%2Flocalhost%3A4173%2F"
-    },
-    {
-      "name": "whatsapp share URL correct",
-      "ok": true,
-      "detail": "Hey Neetu! \u2764\ufe0f I made a little birthday surprise for you. Open this and enjoy your special day! \ud83c\udf80\n\nhttp://localhost:4173/"
     },
     {
       "name": "finale closes",
@@ -271,157 +334,1954 @@
       "detail": ""
     },
     {
-      "name": "replay returns to envelope",
+      "name": "swipe past card 06 opens finale",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "music toggle flips state",
-      "ok": true,
-      "detail": "true -> false"
-    },
-    {
-      "name": "[320x640] envelope heading",
+      "name": "Experience Again returns to envelope",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "[320x640] welcome message",
+      "name": "music never restarted across replay",
+      "ok": true,
+      "detail": "paused=False t 39.5 -> 41.6"
+    },
+    {
+      "name": "WhatsApp share opens wa.me",
+      "ok": true,
+      "detail": "https://wa.me/?text=Hey%20Neetu!%20%E2%9D%A4%EF%B8%8F%20I%20made%20a%20little%20birthday%20surprise%20for%20you.%20Open%20this%20and%20enjoy%20your%20special%20day!%20%F0%9F%8E%80%0A%0Ahttp%3A%2F%2Flocalhost%3A4173%2F"
+    },
+    {
+      "name": "share text carries greeting + live site URL",
+      "ok": true,
+      "detail": "Hey Neetu! \u2764\ufe0f I made a little birthday surprise for you. Open this and enjoy your special day! \ud83c\udf80\n\nhttp://local"
+    },
+    {
+      "name": "share URL is dynamic (built from origin)",
+      "ok": true,
+      "detail": "http://localhost:4173"
+    },
+    {
+      "name": "envelope@320x568: CTA inside viewport",
+      "ok": true,
+      "detail": "ctaBottom=533.828125 vh=568"
+    },
+    {
+      "name": "envelope@320x568: envelope inside viewport",
+      "ok": true,
+      "detail": "envBottom=438.05194091796875"
+    },
+    {
+      "name": "envelope@320x568: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "envelope@375x667: CTA inside viewport",
+      "ok": true,
+      "detail": "ctaBottom=593.765625 vh=667"
+    },
+    {
+      "name": "envelope@375x667: envelope inside viewport",
+      "ok": true,
+      "detail": "envBottom=509.02606201171875"
+    },
+    {
+      "name": "envelope@375x667: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "envelope@390x844: CTA inside viewport",
+      "ok": true,
+      "detail": "ctaBottom=717.59375 vh=844"
+    },
+    {
+      "name": "envelope@390x844: envelope inside viewport",
+      "ok": true,
+      "detail": "envBottom=623.3338623046875"
+    },
+    {
+      "name": "envelope@390x844: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "envelope: badge shows 24 December",
+      "ok": true,
+      "detail": "'24 December'"
+    },
+    {
+      "name": "envelope: label 'Made Special for 24 December'",
+      "ok": true,
+      "detail": "'Made Special for 24 December'"
+    },
+    {
+      "name": "envelope@430x932: CTA inside viewport",
+      "ok": true,
+      "detail": "ctaBottom=768.703125 vh=932"
+    },
+    {
+      "name": "envelope@430x932: envelope inside viewport",
+      "ok": true,
+      "detail": "envBottom=673.0422973632812"
+    },
+    {
+      "name": "envelope@430x932: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "card1@320x568: card fits viewport height",
+      "ok": true,
+      "detail": "top=66 bottom=513.296875 vh=568"
+    },
+    {
+      "name": "card1@320x568: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "card1@320x568: no internal scrolling (inner/body/card)",
+      "ok": true,
+      "detail": "inner=0 body=0 card=0"
+    },
+    {
+      "name": "card1@320x568: message fully visible (no clipped paragraphs)",
+      "ok": true,
+      "detail": "paragraph bottoms vs card bottom 513.296875"
+    },
+    {
+      "name": "card1@320x568: media inside card",
+      "ok": true,
+      "detail": "media={'t': 117.625, 'b': 311.84375, 'l': 25, 'r': 295, 'w': 270, 'h': 194.21875}"
+    },
+    {
+      "name": "card1@320x568: label + heading visible",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "[320x640] card 01 visible",
+      "name": "card1@320x568: photos loaded",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "[320x640] no h-overflow",
+      "name": "card1@320x568: label shows card number + 24 December",
+      "ok": true,
+      "detail": "'Card 01' / '24 December'"
+    },
+    {
+      "name": "card2@320x568: card fits viewport height",
+      "ok": true,
+      "detail": "top=66 bottom=513.296875 vh=568"
+    },
+    {
+      "name": "card2@320x568: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "card2@320x568: no internal scrolling (inner/body/card)",
+      "ok": true,
+      "detail": "inner=0 body=0 card=0"
+    },
+    {
+      "name": "card2@320x568: message fully visible (no clipped paragraphs)",
+      "ok": true,
+      "detail": "paragraph bottoms vs card bottom 513.296875"
+    },
+    {
+      "name": "card2@320x568: media inside card",
+      "ok": true,
+      "detail": "media={'t': 136.75, 'b': 347.84375, 'l': 25, 'r': 295, 'w': 270, 'h': 211.09375}"
+    },
+    {
+      "name": "card2@320x568: label + heading visible",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "[375x667] envelope heading",
+      "name": "card2@320x568: photos loaded",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "[375x667] welcome message",
+      "name": "card2@320x568: label shows card number + 24 December",
+      "ok": true,
+      "detail": "'Card 02' / '24 December'"
+    },
+    {
+      "name": "card3@320x568: card fits viewport height",
+      "ok": true,
+      "detail": "top=66 bottom=513.296875 vh=568"
+    },
+    {
+      "name": "card3@320x568: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "card3@320x568: no internal scrolling (inner/body/card)",
+      "ok": true,
+      "detail": "inner=0 body=0 card=0"
+    },
+    {
+      "name": "card3@320x568: message fully visible (no clipped paragraphs)",
+      "ok": true,
+      "detail": "paragraph bottoms vs card bottom 513.296875"
+    },
+    {
+      "name": "card3@320x568: media inside card",
+      "ok": true,
+      "detail": "media={'t': 117.625, 'b': 287.375, 'l': 25, 'r': 295, 'w': 270, 'h': 169.75}"
+    },
+    {
+      "name": "card3@320x568: label + heading visible",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "[375x667] card 01 visible",
+      "name": "card3@320x568: photos loaded",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "[375x667] no h-overflow",
+      "name": "card3@320x568: label shows card number + 24 December",
+      "ok": true,
+      "detail": "'Card 03' / '24 December'"
+    },
+    {
+      "name": "card4@320x568: card fits viewport height",
+      "ok": true,
+      "detail": "top=66 bottom=513.296875 vh=568"
+    },
+    {
+      "name": "card4@320x568: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "card4@320x568: no internal scrolling (inner/body/card)",
+      "ok": true,
+      "detail": "inner=0 body=0 card=0"
+    },
+    {
+      "name": "card4@320x568: message fully visible (no clipped paragraphs)",
+      "ok": true,
+      "detail": "paragraph bottoms vs card bottom 513.296875"
+    },
+    {
+      "name": "card4@320x568: media inside card",
+      "ok": true,
+      "detail": "media={'t': 117.625, 'b': 353.84375, 'l': 25, 'r': 295, 'w': 270, 'h': 236.21875}"
+    },
+    {
+      "name": "card4@320x568: label + heading visible",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "[430x932] envelope heading",
+      "name": "card4@320x568: photos loaded",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "[430x932] welcome message",
+      "name": "card4@320x568: label shows card number + 24 December",
+      "ok": true,
+      "detail": "'Card 04' / '24 December'"
+    },
+    {
+      "name": "card5@320x568: card fits viewport height",
+      "ok": true,
+      "detail": "top=66 bottom=513.296875 vh=568"
+    },
+    {
+      "name": "card5@320x568: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "card5@320x568: no internal scrolling (inner/body/card)",
+      "ok": true,
+      "detail": "inner=0 body=0 card=0"
+    },
+    {
+      "name": "card5@320x568: message fully visible (no clipped paragraphs)",
+      "ok": true,
+      "detail": "paragraph bottoms vs card bottom 513.296875"
+    },
+    {
+      "name": "card5@320x568: media inside card",
+      "ok": true,
+      "detail": "media={'t': 117.625, 'b': 347.84375, 'l': 25, 'r': 295, 'w': 270, 'h': 230.21875}"
+    },
+    {
+      "name": "card5@320x568: label + heading visible",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "[430x932] card 01 visible",
+      "name": "card5@320x568: photos loaded",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "[430x932] no h-overflow",
+      "name": "card5@320x568: label shows card number + 24 December",
+      "ok": true,
+      "detail": "'Card 05' / '24 December'"
+    },
+    {
+      "name": "card6@320x568: card fits viewport height",
+      "ok": true,
+      "detail": "top=66 bottom=513.296875 vh=568"
+    },
+    {
+      "name": "card6@320x568: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "card6@320x568: no internal scrolling (inner/body/card)",
+      "ok": true,
+      "detail": "inner=0 body=0 card=0"
+    },
+    {
+      "name": "card6@320x568: message fully visible (no clipped paragraphs)",
+      "ok": true,
+      "detail": "paragraph bottoms vs card bottom 513.296875"
+    },
+    {
+      "name": "card6@320x568: media inside card",
+      "ok": true,
+      "detail": "media={'t': 136.75, 'b': 287.140625, 'l': 25, 'r': 295, 'w': 270, 'h': 150.390625}"
+    },
+    {
+      "name": "card6@320x568: label + heading visible",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "[768x1024] envelope heading",
+      "name": "card6@320x568: photos loaded",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "[768x1024] welcome message",
+      "name": "card6@320x568: label shows card number + 24 December",
+      "ok": true,
+      "detail": "'Card 06' / '24 December'"
+    },
+    {
+      "name": "card1@375x667: card fits viewport height",
+      "ok": true,
+      "detail": "top=66 bottom=599.265625 vh=667"
+    },
+    {
+      "name": "card1@375x667: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "card1@375x667: no internal scrolling (inner/body/card)",
+      "ok": true,
+      "detail": "inner=0 body=0 card=0"
+    },
+    {
+      "name": "card1@375x667: message fully visible (no clipped paragraphs)",
+      "ok": true,
+      "detail": "paragraph bottoms vs card bottom 599.265625"
+    },
+    {
+      "name": "card1@375x667: media inside card",
+      "ok": true,
+      "detail": "media={'t': 123.875, 'b': 353.1875, 'l': 27, 'r': 348, 'w': 321, 'h': 229.3125}"
+    },
+    {
+      "name": "card1@375x667: label + heading visible",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "[768x1024] card 01 visible",
+      "name": "card1@375x667: footnote visible & inside card",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "[768x1024] no h-overflow",
+      "name": "card1@375x667: photos loaded",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "[1024x768] envelope heading",
+      "name": "card1@375x667: label shows card number + 24 December",
+      "ok": true,
+      "detail": "'Card 01' / '24 December'"
+    },
+    {
+      "name": "card2@375x667: card fits viewport height",
+      "ok": true,
+      "detail": "top=66 bottom=599.265625 vh=667"
+    },
+    {
+      "name": "card2@375x667: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "card2@375x667: no internal scrolling (inner/body/card)",
+      "ok": true,
+      "detail": "inner=0 body=0 card=0"
+    },
+    {
+      "name": "card2@375x667: message fully visible (no clipped paragraphs)",
+      "ok": true,
+      "detail": "paragraph bottoms vs card bottom 599.265625"
+    },
+    {
+      "name": "card2@375x667: media inside card",
+      "ok": true,
+      "detail": "media={'t': 123.875, 'b': 393.203125, 'l': 27, 'r': 348, 'w': 321, 'h': 269.328125}"
+    },
+    {
+      "name": "card2@375x667: label + heading visible",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "[1024x768] welcome message",
+      "name": "card2@375x667: footnote visible & inside card",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "[1024x768] card 01 visible",
+      "name": "card2@375x667: photos loaded",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "[1024x768] no h-overflow",
+      "name": "card2@375x667: label shows card number + 24 December",
+      "ok": true,
+      "detail": "'Card 02' / '24 December'"
+    },
+    {
+      "name": "card3@375x667: card fits viewport height",
+      "ok": true,
+      "detail": "top=66 bottom=599.265625 vh=667"
+    },
+    {
+      "name": "card3@375x667: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "card3@375x667: no internal scrolling (inner/body/card)",
+      "ok": true,
+      "detail": "inner=0 body=0 card=0"
+    },
+    {
+      "name": "card3@375x667: message fully visible (no clipped paragraphs)",
+      "ok": true,
+      "detail": "paragraph bottoms vs card bottom 599.265625"
+    },
+    {
+      "name": "card3@375x667: media inside card",
+      "ok": true,
+      "detail": "media={'t': 123.875, 'b': 349.234375, 'l': 27, 'r': 348, 'w': 321, 'h': 225.359375}"
+    },
+    {
+      "name": "card3@375x667: label + heading visible",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "[1440x900] envelope heading",
+      "name": "card3@375x667: footnote visible & inside card",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "[1440x900] welcome message",
+      "name": "card3@375x667: photos loaded",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "[1440x900] card 01 visible",
+      "name": "card3@375x667: label shows card number + 24 December",
+      "ok": true,
+      "detail": "'Card 03' / '24 December'"
+    },
+    {
+      "name": "card4@375x667: card fits viewport height",
+      "ok": true,
+      "detail": "top=66 bottom=599.265625 vh=667"
+    },
+    {
+      "name": "card4@375x667: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "card4@375x667: no internal scrolling (inner/body/card)",
+      "ok": true,
+      "detail": "inner=0 body=0 card=0"
+    },
+    {
+      "name": "card4@375x667: message fully visible (no clipped paragraphs)",
+      "ok": true,
+      "detail": "paragraph bottoms vs card bottom 599.265625"
+    },
+    {
+      "name": "card4@375x667: media inside card",
+      "ok": true,
+      "detail": "media={'t': 123.875, 'b': 399.203125, 'l': 27, 'r': 348, 'w': 321, 'h': 275.328125}"
+    },
+    {
+      "name": "card4@375x667: label + heading visible",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "[1440x900] no h-overflow",
+      "name": "card4@375x667: footnote visible & inside card",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "[1440] mouse drag -> card 02",
+      "name": "card4@375x667: photos loaded",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "[1440] next button -> 03",
+      "name": "card4@375x667: label shows card number + 24 December",
+      "ok": true,
+      "detail": "'Card 04' / '24 December'"
+    },
+    {
+      "name": "card5@375x667: card fits viewport height",
+      "ok": true,
+      "detail": "top=66 bottom=599.265625 vh=667"
+    },
+    {
+      "name": "card5@375x667: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "card5@375x667: no internal scrolling (inner/body/card)",
+      "ok": true,
+      "detail": "inner=0 body=0 card=0"
+    },
+    {
+      "name": "card5@375x667: message fully visible (no clipped paragraphs)",
+      "ok": true,
+      "detail": "paragraph bottoms vs card bottom 599.265625"
+    },
+    {
+      "name": "card5@375x667: media inside card",
+      "ok": true,
+      "detail": "media={'t': 123.875, 'b': 393.203125, 'l': 27, 'r': 348, 'w': 321, 'h': 269.328125}"
+    },
+    {
+      "name": "card5@375x667: label + heading visible",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "[1440] arrow key -> 02",
+      "name": "card5@375x667: footnote visible & inside card",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "[1440] body not vertically scrollable",
+      "name": "card5@375x667: photos loaded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card5@375x667: label shows card number + 24 December",
+      "ok": true,
+      "detail": "'Card 05' / '24 December'"
+    },
+    {
+      "name": "card6@375x667: card fits viewport height",
+      "ok": true,
+      "detail": "top=66 bottom=599.265625 vh=667"
+    },
+    {
+      "name": "card6@375x667: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "card6@375x667: no internal scrolling (inner/body/card)",
+      "ok": true,
+      "detail": "inner=0 body=0 card=0"
+    },
+    {
+      "name": "card6@375x667: message fully visible (no clipped paragraphs)",
+      "ok": true,
+      "detail": "paragraph bottoms vs card bottom 599.265625"
+    },
+    {
+      "name": "card6@375x667: media inside card",
+      "ok": true,
+      "detail": "media={'t': 123.875, 'b': 371.546875, 'l': 27, 'r': 348, 'w': 321, 'h': 247.671875}"
+    },
+    {
+      "name": "card6@375x667: label + heading visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card6@375x667: photos loaded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card6@375x667: label shows card number + 24 December",
+      "ok": true,
+      "detail": "'Card 06' / '24 December'"
+    },
+    {
+      "name": "card1@390x844: card fits viewport height",
+      "ok": true,
+      "detail": "top=66 bottom=776.265625 vh=844"
+    },
+    {
+      "name": "card1@390x844: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "card1@390x844: no internal scrolling (inner/body/card)",
+      "ok": true,
+      "detail": "inner=0 body=0 card=0"
+    },
+    {
+      "name": "card1@390x844: message fully visible (no clipped paragraphs)",
+      "ok": true,
+      "detail": "paragraph bottoms vs card bottom 776.265625"
+    },
+    {
+      "name": "card1@390x844: media inside card",
+      "ok": true,
+      "detail": "media={'t': 154.203125, 'b': 462.5, 'l': 32.5, 'r': 357.5, 'w': 325, 'h': 308.296875}"
+    },
+    {
+      "name": "card1@390x844: label + heading visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card1@390x844: footnote visible & inside card",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card1@390x844: photos loaded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card1@390x844: label shows card number + 24 December",
+      "ok": true,
+      "detail": "'Card 01' / '24 December'"
+    },
+    {
+      "name": "card2@390x844: card fits viewport height",
+      "ok": true,
+      "detail": "top=66 bottom=776.265625 vh=844"
+    },
+    {
+      "name": "card2@390x844: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "card2@390x844: no internal scrolling (inner/body/card)",
+      "ok": true,
+      "detail": "inner=0 body=0 card=0"
+    },
+    {
+      "name": "card2@390x844: message fully visible (no clipped paragraphs)",
+      "ok": true,
+      "detail": "paragraph bottoms vs card bottom 776.265625"
+    },
+    {
+      "name": "card2@390x844: media inside card",
+      "ok": true,
+      "detail": "media={'t': 180.3125, 'b': 510.203125, 'l': 32.5, 'r': 357.5, 'w': 325, 'h': 329.890625}"
+    },
+    {
+      "name": "card2@390x844: label + heading visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card2@390x844: footnote visible & inside card",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card2@390x844: photos loaded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card2@390x844: label shows card number + 24 December",
+      "ok": true,
+      "detail": "'Card 02' / '24 December'"
+    },
+    {
+      "name": "card3@390x844: card fits viewport height",
+      "ok": true,
+      "detail": "top=66 bottom=776.265625 vh=844"
+    },
+    {
+      "name": "card3@390x844: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "card3@390x844: no internal scrolling (inner/body/card)",
+      "ok": true,
+      "detail": "inner=0 body=0 card=0"
+    },
+    {
+      "name": "card3@390x844: message fully visible (no clipped paragraphs)",
+      "ok": true,
+      "detail": "paragraph bottoms vs card bottom 776.265625"
+    },
+    {
+      "name": "card3@390x844: media inside card",
+      "ok": true,
+      "detail": "media={'t': 154.203125, 'b': 430.609375, 'l': 32.5, 'r': 357.5, 'w': 325, 'h': 276.40625}"
+    },
+    {
+      "name": "card3@390x844: label + heading visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card3@390x844: footnote visible & inside card",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card3@390x844: photos loaded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card3@390x844: label shows card number + 24 December",
+      "ok": true,
+      "detail": "'Card 03' / '24 December'"
+    },
+    {
+      "name": "card4@390x844: card fits viewport height",
+      "ok": true,
+      "detail": "top=66 bottom=776.265625 vh=844"
+    },
+    {
+      "name": "card4@390x844: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "card4@390x844: no internal scrolling (inner/body/card)",
+      "ok": true,
+      "detail": "inner=0 body=0 card=0"
+    },
+    {
+      "name": "card4@390x844: message fully visible (no clipped paragraphs)",
+      "ok": true,
+      "detail": "paragraph bottoms vs card bottom 776.265625"
+    },
+    {
+      "name": "card4@390x844: media inside card",
+      "ok": true,
+      "detail": "media={'t': 180.3125, 'b': 522.203125, 'l': 32.5, 'r': 357.5, 'w': 325, 'h': 341.890625}"
+    },
+    {
+      "name": "card4@390x844: label + heading visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card4@390x844: footnote visible & inside card",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card4@390x844: photos loaded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card4@390x844: label shows card number + 24 December",
+      "ok": true,
+      "detail": "'Card 04' / '24 December'"
+    },
+    {
+      "name": "card5@390x844: card fits viewport height",
+      "ok": true,
+      "detail": "top=66 bottom=776.265625 vh=844"
+    },
+    {
+      "name": "card5@390x844: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "card5@390x844: no internal scrolling (inner/body/card)",
+      "ok": true,
+      "detail": "inner=0 body=0 card=0"
+    },
+    {
+      "name": "card5@390x844: message fully visible (no clipped paragraphs)",
+      "ok": true,
+      "detail": "paragraph bottoms vs card bottom 776.265625"
+    },
+    {
+      "name": "card5@390x844: media inside card",
+      "ok": true,
+      "detail": "media={'t': 154.203125, 'b': 510.203125, 'l': 32.5, 'r': 357.5, 'w': 325, 'h': 356}"
+    },
+    {
+      "name": "card5@390x844: label + heading visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card5@390x844: footnote visible & inside card",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card5@390x844: photos loaded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card5@390x844: label shows card number + 24 December",
+      "ok": true,
+      "detail": "'Card 05' / '24 December'"
+    },
+    {
+      "name": "card6@390x844: card fits viewport height",
+      "ok": true,
+      "detail": "top=66 bottom=776.265625 vh=844"
+    },
+    {
+      "name": "card6@390x844: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "card6@390x844: no internal scrolling (inner/body/card)",
+      "ok": true,
+      "detail": "inner=0 body=0 card=0"
+    },
+    {
+      "name": "card6@390x844: message fully visible (no clipped paragraphs)",
+      "ok": true,
+      "detail": "paragraph bottoms vs card bottom 776.265625"
+    },
+    {
+      "name": "card6@390x844: media inside card",
+      "ok": true,
+      "detail": "media={'t': 180.3125, 'b': 455.640625, 'l': 32.5, 'r': 357.5, 'w': 325, 'h': 275.328125}"
+    },
+    {
+      "name": "card6@390x844: label + heading visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card6@390x844: photos loaded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card6@390x844: label shows card number + 24 December",
+      "ok": true,
+      "detail": "'Card 06' / '24 December'"
+    },
+    {
+      "name": "card1@430x932: card fits viewport height",
+      "ok": true,
+      "detail": "top=66 bottom=864.265625 vh=932"
+    },
+    {
+      "name": "card1@430x932: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "card1@430x932: no internal scrolling (inner/body/card)",
+      "ok": true,
+      "detail": "inner=0 body=0 card=0"
+    },
+    {
+      "name": "card1@430x932: message fully visible (no clipped paragraphs)",
+      "ok": true,
+      "detail": "paragraph bottoms vs card bottom 864.265625"
+    },
+    {
+      "name": "card1@430x932: media inside card",
+      "ok": true,
+      "detail": "media={'t': 160.28125, 'b': 532.265625, 'l': 34.5, 'r': 395.5, 'w': 361, 'h': 371.984375}"
+    },
+    {
+      "name": "card1@430x932: label + heading visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card1@430x932: footnote visible & inside card",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card1@430x932: photos loaded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card1@430x932: label shows card number + 24 December",
+      "ok": true,
+      "detail": "'Card 01' / '24 December'"
+    },
+    {
+      "name": "card2@430x932: card fits viewport height",
+      "ok": true,
+      "detail": "top=66 bottom=864.265625 vh=932"
+    },
+    {
+      "name": "card2@430x932: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "card2@430x932: no internal scrolling (inner/body/card)",
+      "ok": true,
+      "detail": "inner=0 body=0 card=0"
+    },
+    {
+      "name": "card2@430x932: message fully visible (no clipped paragraphs)",
+      "ok": true,
+      "detail": "paragraph bottoms vs card bottom 864.265625"
+    },
+    {
+      "name": "card2@430x932: media inside card",
+      "ok": true,
+      "detail": "media={'t': 189.0625, 'b': 579.078125, 'l': 34.5, 'r': 395.5, 'w': 361, 'h': 390.015625}"
+    },
+    {
+      "name": "card2@430x932: label + heading visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card2@430x932: footnote visible & inside card",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card2@430x932: photos loaded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card2@430x932: label shows card number + 24 December",
+      "ok": true,
+      "detail": "'Card 02' / '24 December'"
+    },
+    {
+      "name": "card3@430x932: card fits viewport height",
+      "ok": true,
+      "detail": "top=66 bottom=864.265625 vh=932"
+    },
+    {
+      "name": "card3@430x932: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "card3@430x932: no internal scrolling (inner/body/card)",
+      "ok": true,
+      "detail": "inner=0 body=0 card=0"
+    },
+    {
+      "name": "card3@430x932: message fully visible (no clipped paragraphs)",
+      "ok": true,
+      "detail": "paragraph bottoms vs card bottom 864.265625"
+    },
+    {
+      "name": "card3@430x932: media inside card",
+      "ok": true,
+      "detail": "media={'t': 160.28125, 'b': 517.125, 'l': 34.5, 'r': 395.5, 'w': 361, 'h': 356.84375}"
+    },
+    {
+      "name": "card3@430x932: label + heading visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card3@430x932: footnote visible & inside card",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card3@430x932: photos loaded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card3@430x932: label shows card number + 24 December",
+      "ok": true,
+      "detail": "'Card 03' / '24 December'"
+    },
+    {
+      "name": "card4@430x932: card fits viewport height",
+      "ok": true,
+      "detail": "top=66 bottom=864.265625 vh=932"
+    },
+    {
+      "name": "card4@430x932: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "card4@430x932: no internal scrolling (inner/body/card)",
+      "ok": true,
+      "detail": "inner=0 body=0 card=0"
+    },
+    {
+      "name": "card4@430x932: message fully visible (no clipped paragraphs)",
+      "ok": true,
+      "detail": "paragraph bottoms vs card bottom 864.265625"
+    },
+    {
+      "name": "card4@430x932: media inside card",
+      "ok": true,
+      "detail": "media={'t': 189.0625, 'b': 591.078125, 'l': 34.5, 'r': 395.5, 'w': 361, 'h': 402.015625}"
+    },
+    {
+      "name": "card4@430x932: label + heading visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card4@430x932: footnote visible & inside card",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card4@430x932: photos loaded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card4@430x932: label shows card number + 24 December",
+      "ok": true,
+      "detail": "'Card 04' / '24 December'"
+    },
+    {
+      "name": "card5@430x932: card fits viewport height",
+      "ok": true,
+      "detail": "top=66 bottom=864.265625 vh=932"
+    },
+    {
+      "name": "card5@430x932: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "card5@430x932: no internal scrolling (inner/body/card)",
+      "ok": true,
+      "detail": "inner=0 body=0 card=0"
+    },
+    {
+      "name": "card5@430x932: message fully visible (no clipped paragraphs)",
+      "ok": true,
+      "detail": "paragraph bottoms vs card bottom 864.265625"
+    },
+    {
+      "name": "card5@430x932: media inside card",
+      "ok": true,
+      "detail": "media={'t': 160.28125, 'b': 579.078125, 'l': 34.5, 'r': 395.5, 'w': 361, 'h': 418.796875}"
+    },
+    {
+      "name": "card5@430x932: label + heading visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card5@430x932: footnote visible & inside card",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card5@430x932: photos loaded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card5@430x932: label shows card number + 24 December",
+      "ok": true,
+      "detail": "'Card 05' / '24 December'"
+    },
+    {
+      "name": "card6@430x932: card fits viewport height",
+      "ok": true,
+      "detail": "top=66 bottom=864.265625 vh=932"
+    },
+    {
+      "name": "card6@430x932: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "card6@430x932: no internal scrolling (inner/body/card)",
+      "ok": true,
+      "detail": "inner=0 body=0 card=0"
+    },
+    {
+      "name": "card6@430x932: message fully visible (no clipped paragraphs)",
+      "ok": true,
+      "detail": "paragraph bottoms vs card bottom 864.265625"
+    },
+    {
+      "name": "card6@430x932: media inside card",
+      "ok": true,
+      "detail": "media={'t': 189.0625, 'b': 518.296875, 'l': 34.5, 'r': 395.5, 'w': 361, 'h': 329.234375}"
+    },
+    {
+      "name": "card6@430x932: label + heading visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card6@430x932: photos loaded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card6@430x932: label shows card number + 24 December",
+      "ok": true,
+      "detail": "'Card 06' / '24 December'"
+    },
+    {
+      "name": "card1@768x1024: card fits viewport height",
+      "ok": true,
+      "detail": "top=68 bottom=956.265625 vh=1024"
+    },
+    {
+      "name": "card1@768x1024: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "card1@768x1024: no internal scrolling (inner/body/card)",
+      "ok": true,
+      "detail": "inner=0 body=0 card=0"
+    },
+    {
+      "name": "card1@768x1024: message fully visible (no clipped paragraphs)",
+      "ok": true,
+      "detail": "paragraph bottoms vs card bottom 956.265625"
+    },
+    {
+      "name": "card1@768x1024: media inside card",
+      "ok": true,
+      "detail": "media={'t': 167.21875, 'b': 660.53125, 'l': 47, 'r': 721, 'w': 674, 'h': 493.3125}"
+    },
+    {
+      "name": "card1@768x1024: label + heading visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card1@768x1024: footnote visible & inside card",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card1@768x1024: photos loaded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card1@768x1024: label shows card number + 24 December",
+      "ok": true,
+      "detail": "'Card 01' / '24 December'"
+    },
+    {
+      "name": "card2@768x1024: card fits viewport height",
+      "ok": true,
+      "detail": "top=68 bottom=956.265625 vh=1024"
+    },
+    {
+      "name": "card2@768x1024: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "card2@768x1024: no internal scrolling (inner/body/card)",
+      "ok": true,
+      "detail": "inner=0 body=0 card=0"
+    },
+    {
+      "name": "card2@768x1024: message fully visible (no clipped paragraphs)",
+      "ok": true,
+      "detail": "paragraph bottoms vs card bottom 956.265625"
+    },
+    {
+      "name": "card2@768x1024: media inside card",
+      "ok": true,
+      "detail": "media={'t': 167.21875, 'b': 704.53125, 'l': 47, 'r': 721, 'w': 674, 'h': 537.3125}"
+    },
+    {
+      "name": "card2@768x1024: label + heading visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card2@768x1024: footnote visible & inside card",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card2@768x1024: photos loaded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card2@768x1024: label shows card number + 24 December",
+      "ok": true,
+      "detail": "'Card 02' / '24 December'"
+    },
+    {
+      "name": "card3@768x1024: card fits viewport height",
+      "ok": true,
+      "detail": "top=68 bottom=956.265625 vh=1024"
+    },
+    {
+      "name": "card3@768x1024: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "card3@768x1024: no internal scrolling (inner/body/card)",
+      "ok": true,
+      "detail": "inner=0 body=0 card=0"
+    },
+    {
+      "name": "card3@768x1024: message fully visible (no clipped paragraphs)",
+      "ok": true,
+      "detail": "paragraph bottoms vs card bottom 956.265625"
+    },
+    {
+      "name": "card3@768x1024: media inside card",
+      "ok": true,
+      "detail": "media={'t': 167.21875, 'b': 654.53125, 'l': 47, 'r': 721, 'w': 674, 'h': 487.3125}"
+    },
+    {
+      "name": "card3@768x1024: label + heading visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card3@768x1024: footnote visible & inside card",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card3@768x1024: photos loaded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card3@768x1024: label shows card number + 24 December",
+      "ok": true,
+      "detail": "'Card 03' / '24 December'"
+    },
+    {
+      "name": "card4@768x1024: card fits viewport height",
+      "ok": true,
+      "detail": "top=68 bottom=956.265625 vh=1024"
+    },
+    {
+      "name": "card4@768x1024: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "card4@768x1024: no internal scrolling (inner/body/card)",
+      "ok": true,
+      "detail": "inner=0 body=0 card=0"
+    },
+    {
+      "name": "card4@768x1024: message fully visible (no clipped paragraphs)",
+      "ok": true,
+      "detail": "paragraph bottoms vs card bottom 956.265625"
+    },
+    {
+      "name": "card4@768x1024: media inside card",
+      "ok": true,
+      "detail": "media={'t': 167.21875, 'b': 743.71875, 'l': 47, 'r': 721, 'w': 674, 'h': 576.5}"
+    },
+    {
+      "name": "card4@768x1024: label + heading visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card4@768x1024: footnote visible & inside card",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card4@768x1024: photos loaded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card4@768x1024: label shows card number + 24 December",
+      "ok": true,
+      "detail": "'Card 04' / '24 December'"
+    },
+    {
+      "name": "card5@768x1024: card fits viewport height",
+      "ok": true,
+      "detail": "top=68 bottom=956.265625 vh=1024"
+    },
+    {
+      "name": "card5@768x1024: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "card5@768x1024: no internal scrolling (inner/body/card)",
+      "ok": true,
+      "detail": "inner=0 body=0 card=0"
+    },
+    {
+      "name": "card5@768x1024: message fully visible (no clipped paragraphs)",
+      "ok": true,
+      "detail": "paragraph bottoms vs card bottom 956.265625"
+    },
+    {
+      "name": "card5@768x1024: media inside card",
+      "ok": true,
+      "detail": "media={'t': 167.21875, 'b': 704.53125, 'l': 47, 'r': 721, 'w': 674, 'h': 537.3125}"
+    },
+    {
+      "name": "card5@768x1024: label + heading visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card5@768x1024: footnote visible & inside card",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card5@768x1024: photos loaded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card5@768x1024: label shows card number + 24 December",
+      "ok": true,
+      "detail": "'Card 05' / '24 December'"
+    },
+    {
+      "name": "card6@768x1024: card fits viewport height",
+      "ok": true,
+      "detail": "top=68 bottom=956.265625 vh=1024"
+    },
+    {
+      "name": "card6@768x1024: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "card6@768x1024: no internal scrolling (inner/body/card)",
+      "ok": true,
+      "detail": "inner=0 body=0 card=0"
+    },
+    {
+      "name": "card6@768x1024: message fully visible (no clipped paragraphs)",
+      "ok": true,
+      "detail": "paragraph bottoms vs card bottom 956.265625"
+    },
+    {
+      "name": "card6@768x1024: media inside card",
+      "ok": true,
+      "detail": "media={'t': 167.21875, 'b': 672.953125, 'l': 47, 'r': 721, 'w': 674, 'h': 505.734375}"
+    },
+    {
+      "name": "card6@768x1024: label + heading visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card6@768x1024: photos loaded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card6@768x1024: label shows card number + 24 December",
+      "ok": true,
+      "detail": "'Card 06' / '24 December'"
+    },
+    {
+      "name": "card1@1024x768: card fits viewport height",
+      "ok": true,
+      "detail": "top=68 bottom=700.265625 vh=768"
+    },
+    {
+      "name": "card1@1024x768: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "card1@1024x768: no internal scrolling (inner/body/card)",
+      "ok": true,
+      "detail": "inner=0 body=0 card=0"
+    },
+    {
+      "name": "card1@1024x768: message fully visible (no clipped paragraphs)",
+      "ok": true,
+      "detail": "paragraph bottoms vs card bottom 700.265625"
+    },
+    {
+      "name": "card1@1024x768: media inside card",
+      "ok": true,
+      "detail": "media={'t': 134.078125, 'b': 668.546875, 'l': 475.65625, 'r': 966.1875, 'w': 490.53125, 'h': 534.46875}"
+    },
+    {
+      "name": "card1@1024x768: label + heading visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card1@1024x768: footnote visible & inside card",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card1@1024x768: photos loaded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card1@1024x768: label shows card number + 24 December",
+      "ok": true,
+      "detail": "'Card 01' / '24 December'"
+    },
+    {
+      "name": "card2@1024x768: card fits viewport height",
+      "ok": true,
+      "detail": "top=68 bottom=700.265625 vh=768"
+    },
+    {
+      "name": "card2@1024x768: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "card2@1024x768: no internal scrolling (inner/body/card)",
+      "ok": true,
+      "detail": "inner=0 body=0 card=0"
+    },
+    {
+      "name": "card2@1024x768: message fully visible (no clipped paragraphs)",
+      "ok": true,
+      "detail": "paragraph bottoms vs card bottom 700.265625"
+    },
+    {
+      "name": "card2@1024x768: media inside card",
+      "ok": true,
+      "detail": "media={'t': 134.078125, 'b': 668.546875, 'l': 475.65625, 'r': 966.1875, 'w': 490.53125, 'h': 534.46875}"
+    },
+    {
+      "name": "card2@1024x768: label + heading visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card2@1024x768: footnote visible & inside card",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card2@1024x768: photos loaded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card2@1024x768: label shows card number + 24 December",
+      "ok": true,
+      "detail": "'Card 02' / '24 December'"
+    },
+    {
+      "name": "card3@1024x768: card fits viewport height",
+      "ok": true,
+      "detail": "top=68 bottom=700.265625 vh=768"
+    },
+    {
+      "name": "card3@1024x768: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "card3@1024x768: no internal scrolling (inner/body/card)",
+      "ok": true,
+      "detail": "inner=0 body=0 card=0"
+    },
+    {
+      "name": "card3@1024x768: message fully visible (no clipped paragraphs)",
+      "ok": true,
+      "detail": "paragraph bottoms vs card bottom 700.265625"
+    },
+    {
+      "name": "card3@1024x768: media inside card",
+      "ok": true,
+      "detail": "media={'t': 134.078125, 'b': 668.546875, 'l': 475.65625, 'r': 966.1875, 'w': 490.53125, 'h': 534.46875}"
+    },
+    {
+      "name": "card3@1024x768: label + heading visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card3@1024x768: footnote visible & inside card",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card3@1024x768: photos loaded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card3@1024x768: label shows card number + 24 December",
+      "ok": true,
+      "detail": "'Card 03' / '24 December'"
+    },
+    {
+      "name": "card4@1024x768: card fits viewport height",
+      "ok": true,
+      "detail": "top=68 bottom=700.265625 vh=768"
+    },
+    {
+      "name": "card4@1024x768: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "card4@1024x768: no internal scrolling (inner/body/card)",
+      "ok": true,
+      "detail": "inner=0 body=0 card=0"
+    },
+    {
+      "name": "card4@1024x768: message fully visible (no clipped paragraphs)",
+      "ok": true,
+      "detail": "paragraph bottoms vs card bottom 700.265625"
+    },
+    {
+      "name": "card4@1024x768: media inside card",
+      "ok": true,
+      "detail": "media={'t': 134.078125, 'b': 668.546875, 'l': 475.65625, 'r': 966.1875, 'w': 490.53125, 'h': 534.46875}"
+    },
+    {
+      "name": "card4@1024x768: label + heading visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card4@1024x768: footnote visible & inside card",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card4@1024x768: photos loaded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card4@1024x768: label shows card number + 24 December",
+      "ok": true,
+      "detail": "'Card 04' / '24 December'"
+    },
+    {
+      "name": "card5@1024x768: card fits viewport height",
+      "ok": true,
+      "detail": "top=68 bottom=700.265625 vh=768"
+    },
+    {
+      "name": "card5@1024x768: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "card5@1024x768: no internal scrolling (inner/body/card)",
+      "ok": true,
+      "detail": "inner=0 body=0 card=0"
+    },
+    {
+      "name": "card5@1024x768: message fully visible (no clipped paragraphs)",
+      "ok": true,
+      "detail": "paragraph bottoms vs card bottom 700.265625"
+    },
+    {
+      "name": "card5@1024x768: media inside card",
+      "ok": true,
+      "detail": "media={'t': 134.078125, 'b': 668.546875, 'l': 475.65625, 'r': 966.1875, 'w': 490.53125, 'h': 534.46875}"
+    },
+    {
+      "name": "card5@1024x768: label + heading visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card5@1024x768: footnote visible & inside card",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card5@1024x768: photos loaded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card5@1024x768: label shows card number + 24 December",
+      "ok": true,
+      "detail": "'Card 05' / '24 December'"
+    },
+    {
+      "name": "card6@1024x768: card fits viewport height",
+      "ok": true,
+      "detail": "top=68 bottom=700.265625 vh=768"
+    },
+    {
+      "name": "card6@1024x768: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "card6@1024x768: no internal scrolling (inner/body/card)",
+      "ok": true,
+      "detail": "inner=0 body=0 card=0"
+    },
+    {
+      "name": "card6@1024x768: message fully visible (no clipped paragraphs)",
+      "ok": true,
+      "detail": "paragraph bottoms vs card bottom 700.265625"
+    },
+    {
+      "name": "card6@1024x768: media inside card",
+      "ok": true,
+      "detail": "media={'t': 134.078125, 'b': 668.546875, 'l': 475.65625, 'r': 966.1875, 'w': 490.53125, 'h': 534.46875}"
+    },
+    {
+      "name": "card6@1024x768: label + heading visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card6@1024x768: photos loaded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card6@1024x768: label shows card number + 24 December",
+      "ok": true,
+      "detail": "'Card 06' / '24 December'"
+    },
+    {
+      "name": "desktop two-column layout @1024",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card1@1440x900: card fits viewport height",
+      "ok": true,
+      "detail": "top=70 bottom=832.265625 vh=900"
+    },
+    {
+      "name": "card1@1440x900: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "card1@1440x900: no internal scrolling (inner/body/card)",
+      "ok": true,
+      "detail": "inner=0 body=0 card=0"
+    },
+    {
+      "name": "card1@1440x900: message fully visible (no clipped paragraphs)",
+      "ok": true,
+      "detail": "paragraph bottoms vs card bottom 832.265625"
+    },
+    {
+      "name": "card1@1440x900: media inside card",
+      "ok": true,
+      "detail": "media={'t': 150, 'b': 789.265625, 'l': 670.15625, 'r': 1343, 'w': 672.84375, 'h': 639.265625}"
+    },
+    {
+      "name": "card1@1440x900: label + heading visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card1@1440x900: footnote visible & inside card",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card1@1440x900: photos loaded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card1@1440x900: label shows card number + 24 December",
+      "ok": true,
+      "detail": "'Card 01' / '24 December'"
+    },
+    {
+      "name": "card2@1440x900: card fits viewport height",
+      "ok": true,
+      "detail": "top=70 bottom=832.265625 vh=900"
+    },
+    {
+      "name": "card2@1440x900: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "card2@1440x900: no internal scrolling (inner/body/card)",
+      "ok": true,
+      "detail": "inner=0 body=0 card=0"
+    },
+    {
+      "name": "card2@1440x900: message fully visible (no clipped paragraphs)",
+      "ok": true,
+      "detail": "paragraph bottoms vs card bottom 832.265625"
+    },
+    {
+      "name": "card2@1440x900: media inside card",
+      "ok": true,
+      "detail": "media={'t': 150, 'b': 789.265625, 'l': 670.15625, 'r': 1343, 'w': 672.84375, 'h': 639.265625}"
+    },
+    {
+      "name": "card2@1440x900: label + heading visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card2@1440x900: footnote visible & inside card",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card2@1440x900: photos loaded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card2@1440x900: label shows card number + 24 December",
+      "ok": true,
+      "detail": "'Card 02' / '24 December'"
+    },
+    {
+      "name": "card3@1440x900: card fits viewport height",
+      "ok": true,
+      "detail": "top=70 bottom=832.265625 vh=900"
+    },
+    {
+      "name": "card3@1440x900: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "card3@1440x900: no internal scrolling (inner/body/card)",
+      "ok": true,
+      "detail": "inner=0 body=0 card=0"
+    },
+    {
+      "name": "card3@1440x900: message fully visible (no clipped paragraphs)",
+      "ok": true,
+      "detail": "paragraph bottoms vs card bottom 832.265625"
+    },
+    {
+      "name": "card3@1440x900: media inside card",
+      "ok": true,
+      "detail": "media={'t': 150, 'b': 789.265625, 'l': 670.15625, 'r': 1343, 'w': 672.84375, 'h': 639.265625}"
+    },
+    {
+      "name": "card3@1440x900: label + heading visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card3@1440x900: footnote visible & inside card",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card3@1440x900: photos loaded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card3@1440x900: label shows card number + 24 December",
+      "ok": true,
+      "detail": "'Card 03' / '24 December'"
+    },
+    {
+      "name": "card4@1440x900: card fits viewport height",
+      "ok": true,
+      "detail": "top=70 bottom=832.265625 vh=900"
+    },
+    {
+      "name": "card4@1440x900: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "card4@1440x900: no internal scrolling (inner/body/card)",
+      "ok": true,
+      "detail": "inner=0 body=0 card=0"
+    },
+    {
+      "name": "card4@1440x900: message fully visible (no clipped paragraphs)",
+      "ok": true,
+      "detail": "paragraph bottoms vs card bottom 832.265625"
+    },
+    {
+      "name": "card4@1440x900: media inside card",
+      "ok": true,
+      "detail": "media={'t': 150, 'b': 789.265625, 'l': 670.15625, 'r': 1343, 'w': 672.84375, 'h': 639.265625}"
+    },
+    {
+      "name": "card4@1440x900: label + heading visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card4@1440x900: footnote visible & inside card",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card4@1440x900: photos loaded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card4@1440x900: label shows card number + 24 December",
+      "ok": true,
+      "detail": "'Card 04' / '24 December'"
+    },
+    {
+      "name": "card5@1440x900: card fits viewport height",
+      "ok": true,
+      "detail": "top=70 bottom=832.265625 vh=900"
+    },
+    {
+      "name": "card5@1440x900: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "card5@1440x900: no internal scrolling (inner/body/card)",
+      "ok": true,
+      "detail": "inner=0 body=0 card=0"
+    },
+    {
+      "name": "card5@1440x900: message fully visible (no clipped paragraphs)",
+      "ok": true,
+      "detail": "paragraph bottoms vs card bottom 832.265625"
+    },
+    {
+      "name": "card5@1440x900: media inside card",
+      "ok": true,
+      "detail": "media={'t': 150, 'b': 789.265625, 'l': 670.15625, 'r': 1343, 'w': 672.84375, 'h': 639.265625}"
+    },
+    {
+      "name": "card5@1440x900: label + heading visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card5@1440x900: footnote visible & inside card",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card5@1440x900: photos loaded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card5@1440x900: label shows card number + 24 December",
+      "ok": true,
+      "detail": "'Card 05' / '24 December'"
+    },
+    {
+      "name": "card6@1440x900: card fits viewport height",
+      "ok": true,
+      "detail": "top=70 bottom=832.265625 vh=900"
+    },
+    {
+      "name": "card6@1440x900: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "card6@1440x900: no internal scrolling (inner/body/card)",
+      "ok": true,
+      "detail": "inner=0 body=0 card=0"
+    },
+    {
+      "name": "card6@1440x900: message fully visible (no clipped paragraphs)",
+      "ok": true,
+      "detail": "paragraph bottoms vs card bottom 832.265625"
+    },
+    {
+      "name": "card6@1440x900: media inside card",
+      "ok": true,
+      "detail": "media={'t': 150, 'b': 789.265625, 'l': 670.15625, 'r': 1343, 'w': 672.84375, 'h': 639.265625}"
+    },
+    {
+      "name": "card6@1440x900: label + heading visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card6@1440x900: photos loaded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "card6@1440x900: label shows card number + 24 December",
+      "ok": true,
+      "detail": "'Card 06' / '24 December'"
+    },
+    {
+      "name": "desktop two-column layout @1440",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "reduced-motion: opens promptly (< 2s)",
+      "ok": true,
+      "detail": "1.54s"
+    },
+    {
+      "name": "zero console/page/request errors",
       "ok": true,
       "detail": ""
     }
-  ],
-  "console_errors": [],
-  "page_errors": [],
-  "failed_requests": []
+  ]
 }
